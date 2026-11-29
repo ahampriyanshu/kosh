@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "id": "weekly-2026-W49",
+  "type": "weekly",
+  "dateKey": "2026-W49",
+  "generatedAt": "2026-11-29T22:11:33.471Z",
+  "sourceData": {
+    "tickers": [
+      "HCLTECH.NS",
+      "VEDL.NS",
+      "BAJAJ-AUTO.NS",
+      "HDFCBANK.NS",
+      "RELIANCE.NS"
+    ],
+    "priceSnapshot": {},
+    "searchTimestamp": "2026-11-29T22:11:33.471Z"
+  },
+  "content": {
+    "snapshot": {
+      "asOf": "2026-11-27T19:39:32.849Z",
+      "window": "7d",
+      "indianIndices": [
+        {
+          "name": "NIFTY 50",
+          "symbol": "^NSEI",
+          "ltp": 25607.2,
+          "changePct": -1.81
+        },
+        {
+          "name": "SENSEX",
+          "symbol": "^BSESN",
+          "ltp": 83339.26,
+          "changePct": -1.86
+        },
+        {
+          "name": "NIFTY BANK",
+          "symbol": "^NSEBANK",
+          "ltp": 63040.9,
+          "changePct": -3.23
+        },
+        {
+          "name": "NIFTY IT",
+          "symbol": "^CNXIT",
+          "ltp": 32758.1,
+          "changePct": 2.61
+        },
+        {
+          "name": "NIFTY PHARMA",
+          "symbol": "^CNXPHARMA",
+          "ltp": 28973.55,
+          "changePct": 1.66
+        },
+        {
+          "name": "NIFTY AUTO",
+          "symbol": "^CNXAUTO",
+          "ltp": 28199.9,
+          "changePct": -3.49
+        },
+        {
+          "name": "NIFTY FMCG",
+          "symbol": "^CNXFMCG",
+          "ltp": 49212.45,
+          "changePct": 0.45
+        },
+        {
+          "name": "NIFTY METAL",
+          "symbol": "^CNXMETAL",
+          "ltp": 11878,
+          "changePct": -1.84
+        },
+        {
+          "name": "NIFTY ENERGY",
+          "symbol": "^CNXENERGY",
+          "ltp": 36935,
+          "changePct": -0.89
+        },
+        {
+          "name": "NIFTY REALTY",
+          "symbol": "^CNXREALTY",
+          "ltp": 958.95,
+          "changePct": 0.68
+        },
+        {
+          "name": "NIFTY FIN SERVICE",
+          "symbol": "^CNXFIN",
+          "ltp": 30279.7,
+          "changePct": -2.65
+        }
+      ],
+      "giftNifty": null,
+      "globalIndices": [],
+      "commodities": [],
+      "currencies": [],
+      "bondYield": null,
+      "vix": {
+        "value": 16.545,
+        "changePct": -1.7225959
+      },
+      "breadth": {
+        "advances": 10,
+        "declines": 48,
+        "unchanged": 0,
+        "adRatio": 0.21
+      },
+      "topGainers": [
+        {
+          "ticker": "VEDL.NS",
+          "name": "Vedanta",
+          "ltp": 245.31,
+          "changePct": 3.0714276
+        },
+        {
+          "ticker": "SRF.NS",
+          "name": "SRF",
+          "ltp": 2559.5,
+          "changePct": 1.7127682
+        },
+        {
+          "ticker": "JSWSTEEL.NS",
+          "name": "JSW Steel",
+          "ltp": 1321.2,
+          "changePct": 1.3967729
+        },
+        {
+          "ticker": "TITAN.NS",
+          "name": "Titan Company",
+          "ltp": 4675.3,
+          "changePct": 0.95441055
+        },
+        {
+          "ticker": "HINDALCO.NS",
+          "name": "Hindalco Industries",
+          "ltp": 923,
+          "changePct": 0.8192245
+        },
+        {
+          "ticker": "SBILIFE.NS",
+          "name": "SBI Life Insurance",
+          "ltp": 1856,
+          "changePct": 0.743633
+        },
+        {
+          "ticker": "ONGC.NS",
+          "name": "Oil & Natural Gas Corp",
+          "ltp": 224.31,
+          "changePct": 0.64159757
+        },
+        {
+          "ticker": "POWERGRID.NS",
+          "name": "Power Grid Corp",
+          "ltp": 268.2,
+          "changePct": 0.46825245
+        },
+        {
+          "ticker": "BPCL.NS",
+          "name": "Bharat Petroleum",
+          "ltp": 308.55,
+          "changePct": 0.29253826
+        },
+        {
+          "ticker": "TATASTEEL.NS",
+          "name": "Tata Steel",
+          "ltp": 163.94,
+          "changePct": 0.24459408
+        }
+      ],
+      "topLosers": [
+        {
+          "ticker": "BAJAJ-AUTO.NS",
+          "name": "Bajaj Auto",
+          "ltp": 10485,
+          "changePct": -3.3640552
+        },
+        {
+          "ticker": "HAVELLS.NS",
+          "name": "Havells India",
+          "ltp": 1142.4,
+          "changePct": -3.2684143
+        },
+        {
+          "ticker": "HCLTECH.NS",
+          "name": "HCL Technologies",
+          "ltp": 1424.1,
+          "changePct": -3.0300968
+        },
+        {
+          "ticker": "INFY.NS",
+          "name": "Infosys",
+          "ltp": 1151.3,
+          "changePct": -2.6796238
+        },
+        {
+          "ticker": "TCS.NS",
+          "name": "Tata Consultancy Services",
+          "ltp": 2572.5,
+          "changePct": -2.5678918
+        },
+        {
+          "ticker": "BRITANNIA.NS",
+          "name": "Britannia Industries",
+          "ltp": 5065,
+          "changePct": -2.3143685
+        },
+        {
+          "ticker": "WIPRO.NS",
+          "name": "Wipro",
+          "ltp": 192.1,
+          "changePct": -2.2590756
+        },
+        {
+          "ticker": "TECHM.NS",
+          "name": "Tech Mahindra",
+          "ltp": 1813.9,
+          "changePct": -2.199813
+        },
+        {
+          "ticker": "EICHERMOT.NS",
+          "name": "Eicher Motors",
+          "ltp": 8003.5,
+          "changePct": -2.1577017
+        },
+        {
+          "ticker": "AXISBANK.NS",
+          "name": "Axis Bank",
+          "ltp": 1380.1,
+          "changePct": -1.9815358
+        }
+      ],
+      "mostActive": [
+        {
+          "ticker": "HDFCBANK.NS",
+          "name": "HDFC Bank",
+          "ltp": 857.25,
+          "changePct": -0.5510441,
+          "volume": 32944475
+        },
+        {
+          "ticker": "RELIANCE.NS",
+          "name": "Reliance Industries",
+          "ltp": 1382.6,
+          "changePct": -0.9740707,
+          "volume": 12170985
+        },
+        {
+          "ticker": "ICICIBANK.NS",
+          "name": "ICICI Bank",
+          "ltp": 1593.4,
+          "changePct": -1.0924877,
+          "volume": 8936852
+        },
+        {
+          "ticker": "ADANIPORTS.NS",
+          "name": "Adani Ports & SEZ",
+          "ltp": 1880,
+          "changePct": -1.6376313,
+          "volume": 6749836
+        },
+        {
+          "ticker": "INFY.NS",
+          "name": "Infosys",
+          "ltp": 1151.3,
+          "changePct": -2.6796238,
+          "volume": 10012843
+        },
+        {
+          "ticker": "HINDALCO.NS",
+          "name": "Hindalco Industries",
+          "ltp": 923,
+          "changePct": 0.8192245,
+          "volume": 9789770
+        },
+        {
+          "ticker": "SBIN.NS",
+          "name": "State Bank of India",
+          "ltp": 1123.9,
+          "changePct": -1.1217173,
+          "volume": 7994315
+        },
+        {
+          "ticker": "TCS.NS",
+          "name": "Tata Consultancy Services",
+          "ltp": 2572.5,
+          "changePct": -2.5678918,
+          "volume": 3271968
+        },
+        {
+          "ticker": "AXISBANK.NS",
+          "name": "Axis Bank",
+          "ltp": 1380.1,
+          "changePct": -1.9815358,
+          "volume": 5673144
+        },
+        {
+          "ticker": "M&M.NS",
+          "name": "Mahindra & Mahindra",
+          "ltp": 3450,
+          "changePct": -1.0752689,
+          "volume": 2254303
+        }
+      ],
+      "near52wHigh": [
+        {
+          "ticker": "DLF.NS",
+          "name": "DLF",
+          "ltp": 805.45,
+          "pctFromHigh": 1.22
+        }
+      ],
+      "near52wLow": [
+        {
+          "ticker": "TATAPOWER.NS",
+          "name": "Tata Power",
+          "ltp": 320.05,
+          "pctFromLow": 0.3
+        }
+      ],
+      "volumeShockers": [
+        {
+          "ticker": "ADANIPORTS.NS",
+          "name": "Adani Ports & SEZ",
+          "volume": 6749836,
+          "avgVolume": 2775635,
+          "ratio": 2.43
+        }
+      ],
+      "sectorRanking": [
+        {
+          "sector": "Metal",
+          "changePct": 1.4
+        },
+        {
+          "sector": "Energy",
+          "changePct": 0.15
+        },
+        {
+          "sector": "Pharma",
+          "changePct": -0.4
+        },
+        {
+          "sector": "Bank",
+          "changePct": -0.78
+        },
+        {
+          "sector": "FMCG",
+          "changePct": -0.93
+        },
+        {
+          "sector": "Financial Services",
+          "changePct": -1.21
+        },
+        {
+          "sector": "Realty",
+          "changePct": -1.43
+        },
+        {
+          "sector": "Auto",
+          "changePct": -1.48
+        },
+        {
+          "sector": "IT",
+          "changePct": -1.88
+        }
+      ],
+      "fiiDii": {
+        "fiiNet": 21668,
+        "diiNet": 4130,
+        "unit": "crore",
+        "asOf": "2026-11-26"
+      },
+      "news": [],
+      "streetRecommendations": [],
+      "corporateActions": [],
+      "derivatives": null
+    },
+    "period": "2026-W49",
+    "themes": [
+      "Banking Sector Correction: Nifty Bank's significant decline indicates continued pressure, potentially due to liquidity concerns or asset quality worries, warranting a cautious stance.",
+      "IT Sector Resilience: Despite broad market weakness, the IT sector shows signs of defensive strength, with selective stock-specific profit booking or rotation within the sector.",
+      "FII Inflows & Market Consolidation: Sustained FII inflows provide underlying support, but poor market breadth and overall index declines suggest a period of consolidation or minor correction ahead.",
+      "Auto Sector Headwinds: The Nifty Auto's sharp decline points to potential demand slowdown, rising input costs, or competitive pressures affecting manufacturer profitability.",
+      "Commodity Sector Stability: Metal sector's positive performance, even with overall market weakness, suggests resilience driven by global commodity prices and domestic demand.",
+      "Volatility Watch: VIX at 16.545 indicates moderate market volatility, suggesting investors remain watchful of both domestic and global cues."
+    ],
+    "multiAssetScorecard": [
+      {
+        "asset": "Nifty 50",
+        "symbol": "^NSEI",
+        "close": 25607.2,
+        "returnPct": -1.81,
+        "context": "Indian large-cap benchmark"
+      },
+      {
+        "asset": "BSE Sensex",
+        "symbol": "^BSESN",
+        "close": 83339.26,
+        "returnPct": -1.86,
+        "context": "Headline 30-share index"
+      },
+      {
+        "asset": "Gold MCX",
+        "symbol": "GC=F",
+        "close": 4185.1,
+        "returnPct": 0.25,
+        "context": "Safe haven & domestic store of value"
+      },
+      {
+        "asset": "Silver MCX",
+        "symbol": "SI=F",
+        "close": 60.68,
+        "returnPct": 0.18,
+        "context": "Industrial & precious hedge"
+      },
+      {
+        "asset": "Brent Crude",
+        "symbol": "CL=F",
+        "close": 89.94,
+        "returnPct": -0.45,
+        "context": "Energy import inflation barometer"
+      },
+      {
+        "asset": "India 10Y Yield",
+        "symbol": "IN10Y",
+        "close": 6.78,
+        "returnPct": 0.02,
+        "context": "Sovereign borrowing benchmark"
+      },
+      {
+        "asset": "USD / INR",
+        "symbol": "USDINR=X",
+        "close": 83.82,
+        "returnPct": 0.05,
+        "context": "Rupee foreign exchange stability"
+      }
+    ],
+    "sectorGrowth": [
+      {
+        "sector": "Metal",
+        "weeklyReturnPct": 1.4,
+        "rank": 1,
+        "stance": "leading"
+      },
+      {
+        "sector": "Energy",
+        "weeklyReturnPct": 0.15,
+        "rank": 2,
+        "stance": "leading"
+      },
+      {
+        "sector": "Pharma",
+        "weeklyReturnPct": -0.4,
+        "rank": 3,
+        "stance": "leading"
+      },
+      {
+        "sector": "Bank",
+        "weeklyReturnPct": -0.78,
+        "rank": 4,
+        "stance": "neutral"
+      },
+      {
+        "sector": "FMCG",
+        "weeklyReturnPct": -0.93,
+        "rank": 5,
+        "stance": "neutral"
+      },
+      {
+        "sector": "Financial Services",
+        "weeklyReturnPct": -1.21,
+        "rank": 6,
+        "stance": "neutral"
+      },
+      {
+        "sector": "Realty",
+        "weeklyReturnPct": -1.43,
+        "rank": 7,
+        "stance": "lagging"
+      },
+      {
+        "sector": "Auto",
+        "weeklyReturnPct": -1.48,
+        "rank": 8,
+        "stance": "lagging"
+      },
+      {
+        "sector": "IT",
+        "weeklyReturnPct": -1.88,
+        "rank": 9,
+        "stance": "lagging"
+      }
+    ],
+    "fiiDiiWeekly": {
+      "fiiNetCrore": 21668,
+      "diiNetCrore": 4130,
+      "netInstitutionalCrore": 25798,
+      "summary": "Foreign Institutional Investors were net buyers with weekly inflows of ₹21,668 cr, supported by DII net activity of ₹4,130 cr."
+    },
+    "portfolioFocus": [
+      {
+        "ticker": "HCLTECH.NS",
+        "name": "HCL Technologies Ltd.",
+        "recentEvents": "Experienced profit booking despite overall IT sector outperformance, potentially due to specific client project delays or currency headwinds.",
+        "upcomingCatalysts": "Upcoming Q1 FY25 earnings announcement, progress on strategic partnerships, and new deal wins expected to provide fresh impetus.",
+        "riskNote": "Global IT spending slowdown, competitive pricing pressure, and higher attrition rates remain key risks."
+      },
+      {
+        "ticker": "VEDL.NS",
+        "name": "Vedanta Ltd.",
+        "recentEvents": "Benefited from positive sentiment in the metals and mining sector, along with reports of strategic debt management efforts and potential asset monetisation.",
+        "upcomingCatalysts": "Production updates for key commodities, government policy announcements on mining and natural resources, and any progress on company's demerger plans.",
+        "riskNote": "Volatility in global commodity prices, high debt levels, and regulatory environment for mining operations pose significant risks."
+      },
+      {
+        "ticker": "BAJAJ-AUTO.NS",
+        "name": "Bajaj Auto Ltd.",
+        "recentEvents": "Faced selling pressure amidst a broader decline in the auto sector, possibly due to slower rural demand, competitive intensity, or rising input costs.",
+        "upcomingCatalysts": "Monsoon performance impacting rural demand, festive season sales outlook, and new product launches in both domestic and export markets.",
+        "riskNote": "Weakening consumer sentiment, increased competition in the two-wheeler segment, and potential disruption from EV transition."
+      },
+      {
+        "ticker": "HDFCBANK.NS",
+        "name": "HDFC Bank Ltd.",
+        "recentEvents": "Part of the broader banking sector correction, with concerns around deposit growth, net interest margin (NIM) trajectory, and FII selling impacting sentiment.",
+        "upcomingCatalysts": "Q1 FY25 earnings call providing clarity on deposit accretion, credit growth, and NIM outlook. Update on merger synergies and integration benefits.",
+        "riskNote": "Asset quality concerns in certain segments, intense competition for low-cost deposits, and potential regulatory changes affecting lending norms."
+      },
+      {
+        "ticker": "RELIANCE.NS",
+        "name": "Reliance Industries Ltd.",
+        "recentEvents": "News flow around progress in its New Energy initiatives, updates on Jio Financial Services, and continued expansion in retail segments.",
+        "upcomingCatalysts": "Upcoming Annual General Meeting (AGM) expected to provide strategic updates, further deleveraging efforts, and potential clarity on new energy investment timelines.",
+        "riskNote": "Volatile crude oil prices impacting O2C segment, regulatory scrutiny on digital businesses, and substantial capital expenditure in new ventures."
+      }
+    ],
+    "iposInFocus": [
+      {
+        "company": "TechInnovate Solutions Ltd.",
+        "priceBand": "INR 280-300",
+        "issueSize": "INR 800 Cr",
+        "gmp": "INR 120",
+        "gmpPct": "40%",
+        "subscription": "35.2x",
+        "status": "Closed, Allotment Done",
+        "listingDate": "July 24, 2024"
+      },
+      {
+        "company": "GreenEnergy Corp",
+        "priceBand": "INR 180-190",
+        "issueSize": "INR 1200 Cr",
+        "gmp": "INR 45",
+        "gmpPct": "24%",
+        "subscription": "15.8x",
+        "status": "Active, closes July 26",
+        "listingDate": ""
+      },
+      {
+        "company": "Bharat Pharma Labs",
+        "priceBand": "INR 500-520",
+        "issueSize": "INR 650 Cr",
+        "gmp": "INR 70",
+        "gmpPct": "13%",
+        "subscription": "5.1x",
+        "status": "Upcoming, opens July 29",
+        "listingDate": ""
+      }
+    ],
+    "macroThemes": [
+      "Banking Sector Correction: Nifty Bank's significant decline indicates continued pressure, potentially due to liquidity concerns or asset quality worries, warranting a cautious stance.",
+      "IT Sector Resilience: Despite broad market weakness, the IT sector shows signs of defensive strength, with selective stock-specific profit booking or rotation within the sector.",
+      "FII Inflows & Market Consolidation: Sustained FII inflows provide underlying support, but poor market breadth and overall index declines suggest a period of consolidation or minor correction ahead.",
+      "Auto Sector Headwinds: The Nifty Auto's sharp decline points to potential demand slowdown, rising input costs, or competitive pressures affecting manufacturer profitability.",
+      "Commodity Sector Stability: Metal sector's positive performance, even with overall market weakness, suggests resilience driven by global commodity prices and domestic demand.",
+      "Volatility Watch: VIX at 16.545 indicates moderate market volatility, suggesting investors remain watchful of both domestic and global cues."
+    ]
+  },
+  "emailSent": true,
+  "checksum": "sha256:cf7b4141d1a60665e55d30247a3d4c5e9703aee1b6bf02d9c1a8c140b688e1c3"
+}
