@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-11-30",
+  "type": "daily",
+  "dateKey": "2026-11-30",
+  "generatedAt": "2026-11-30T03:01:05.741Z",
+  "sourceData": {
+    "tickers": [],
+    "priceSnapshot": {},
+    "searchTimestamp": "2026-11-30T03:01:05.741Z"
+  },
+  "content": {
+    "snapshot": {
+      "asOf": "2026-11-30T03:01:05.741Z",
+      "window": "1d",
+      "indianIndices": [
+        {
+          "name": "NIFTY 50",
+          "symbol": "^NSEI",
+          "ltp": 25607.2,
+          "changePct": -1.0713005
+        },
+        {
+          "name": "SENSEX",
+          "symbol": "^BSESN",
+          "ltp": 83339.26,
+          "changePct": -1.1732007
+        },
+        {
+          "name": "NIFTY BANK",
+          "symbol": "^NSEBANK",
+          "ltp": 63040.9,
+          "changePct": -0.7781538
+        },
+        {
+          "name": "NIFTY IT",
+          "symbol": "^CNXIT",
+          "ltp": 32758.1,
+          "changePct": -1.88337
+        },
+        {
+          "name": "NIFTY PHARMA",
+          "symbol": "^CNXPHARMA",
+          "ltp": 28973.55,
+          "changePct": -0.40304837
+        },
+        {
+          "name": "NIFTY AUTO",
+          "symbol": "^CNXAUTO",
+          "ltp": 28199.9,
+          "changePct": -1.4795587
+        },
+        {
+          "name": "NIFTY FMCG",
+          "symbol": "^CNXFMCG",
+          "ltp": 49212.45,
+          "changePct": -0.92836505
+        },
+        {
+          "name": "NIFTY METAL",
+          "symbol": "^CNXMETAL",
+          "ltp": 11878,
+          "changePct": 1.4043624
+        },
+        {
+          "name": "NIFTY ENERGY",
+          "symbol": "^CNXENERGY",
+          "ltp": 36935,
+          "changePct": 0.14831555
+        },
+        {
+          "name": "NIFTY REALTY",
+          "symbol": "^CNXREALTY",
+          "ltp": 958.95,
+          "changePct": -1.428788
+        },
+        {
+          "name": "NIFTY FIN SERVICE",
+          "symbol": "^CNXFIN",
+          "ltp": 30279.7,
+          "changePct": -1.2062265
+        }
+      ],
+      "giftNifty": null,
+      "globalIndices": [
+        {
+          "name": "Dow Jones",
+          "symbol": "^DJI",
+          "ltp": 50774.94,
+          "changePct": 1.1797704
+        },
+        {
+          "name": "NASDAQ",
+          "symbol": "^IXIC",
+          "ltp": 24129.5,
+          "changePct": 2.3051972
+        },
+        {
+          "name": "S&P 500",
+          "symbol": "^GSPC",
+          "ltp": 7297.49,
+          "changePct": 1.5970203
+        },
+        {
+          "name": "Nikkei 225",
+          "symbol": "^N225",
+          "ltp": 59465.29,
+          "changePct": 1.2845604
+        },
+        {
+          "name": "Hang Seng",
+          "symbol": "^HSI",
+          "ltp": 22726.59,
+          "changePct": 0.14021428
+        },
+        {
+          "name": "FTSE 100",
+          "symbol": "^FTSE",
+          "ltp": 10698.81,
+          "changePct": 0.8436915
+        }
+      ],
+      "commodities": [
+        {
+          "name": "Gold",
+          "value": 3692.3,
+          "changePct": 0.6487679
+        },
+        {
+          "name": "Silver",
+          "value": 44.28,
+          "changePct": 1.3225919
+        },
+        {
+          "name": "Crude Oil",
+          "value": 83.55,
+          "changePct": 0.5657212
+        }
+      ],
+      "currencies": [
+        {
+          "pair": "USD/INR",
+          "value": 92.98,
+          "changePct": 0
+        }
+      ],
+      "bondYield": null,
+      "vix": {
+        "value": 16.545,
+        "changePct": -1.7225959
+      },
+      "breadth": {
+        "advances": 10,
+        "declines": 48,
+        "unchanged": 0,
+        "adRatio": 0.21
+      },
+      "topGainers": [
+        {
+          "ticker": "VEDL.NS",
+          "name": "Vedanta",
+          "ltp": 245.31,
+          "changePct": 3.0714276
+        },
+        {
+          "ticker": "SRF.NS",
+          "name": "SRF",
+          "ltp": 2559.5,
+          "changePct": 1.7127682
+        },
+        {
+          "ticker": "JSWSTEEL.NS",
+          "name": "JSW Steel",
+          "ltp": 1321.2,
+          "changePct": 1.3967729
+        },
+        {
+          "ticker": "TITAN.NS",
+          "name": "Titan Company",
+          "ltp": 4675.3,
+          "changePct": 0.95441055
+        },
+        {
+          "ticker": "HINDALCO.NS",
+          "name": "Hindalco Industries",
+          "ltp": 923,
+          "changePct": 0.8192245
+        },
+        {
+          "ticker": "SBILIFE.NS",
+          "name": "SBI Life Insurance",
+          "ltp": 1856,
+          "changePct": 0.743633
+        },
+        {
+          "ticker": "ONGC.NS",
+          "name": "Oil & Natural Gas Corp",
+          "ltp": 224.31,
+          "changePct": 0.64159757
+        },
+        {
+          "ticker": "POWERGRID.NS",
+          "name": "Power Grid Corp",
+          "ltp": 268.2,
+          "changePct": 0.46825245
+        },
+        {
+          "ticker": "BPCL.NS",
+          "name": "Bharat Petroleum",
+          "ltp": 308.55,
+          "changePct": 0.29253826
+        },
+        {
+          "ticker": "TATASTEEL.NS",
+          "name": "Tata Steel",
+          "ltp": 163.94,
+          "changePct": 0.24459408
+        }
+      ],
+      "topLosers": [
+        {
+          "ticker": "TECHM.NS",
+          "name": "Tech Mahindra",
+          "ltp": 906.95,
+          "changePct": -51.099907
+        },
+        {
+          "ticker": "BAJAJ-AUTO.NS",
+          "name": "Bajaj Auto",
+          "ltp": 10485,
+          "changePct": -3.3640552
+        },
+        {
+          "ticker": "HAVELLS.NS",
+          "name": "Havells India",
+          "ltp": 1142.4,
+          "changePct": -3.2684143
+        },
+        {
+          "ticker": "HCLTECH.NS",
+          "name": "HCL Technologies",
+          "ltp": 1424.1,
+          "changePct": -3.0300968
+        },
+        {
+          "ticker": "INFY.NS",
+          "name": "Infosys",
+          "ltp": 1151.3,
+          "changePct": -2.6796238
+        },
+        {
+          "ticker": "TCS.NS",
+          "name": "Tata Consultancy Services",
+          "ltp": 2572.5,
+          "changePct": -2.5678918
+        },
+        {
+          "ticker": "BRITANNIA.NS",
+          "name": "Britannia Industries",
+          "ltp": 5065,
+          "changePct": -2.3143685
+        },
+        {
+          "ticker": "WIPRO.NS",
+          "name": "Wipro",
+          "ltp": 192.1,
+          "changePct": -2.2590756
+        },
+        {
+          "ticker": "EICHERMOT.NS",
+          "name": "Eicher Motors",
+          "ltp": 8003.5,
+          "changePct": -2.1577017
+        },
+        {
+          "ticker": "AXISBANK.NS",
+          "name": "Axis Bank",
+          "ltp": 1380.1,
+          "changePct": -1.9815358
+        }
+      ],
+      "mostActive": [
+        {
+          "ticker": "HDFCBANK.NS",
+          "name": "HDFC Bank",
+          "ltp": 857.25,
+          "changePct": -0.5510441,
+          "volume": 32950848
+        },
+        {
+          "ticker": "RELIANCE.NS",
+          "name": "Reliance Industries",
+          "ltp": 1382.6,
+          "changePct": -0.9740707,
+          "volume": 12173225
+        },
+        {
+          "ticker": "ICICIBANK.NS",
+          "name": "ICICI Bank",
+          "ltp": 1593.4,
+          "changePct": -1.0924877,
+          "volume": 8937833
+        },
+        {
+          "ticker": "ADANIPORTS.NS",
+          "name": "Adani Ports & SEZ",
+          "ltp": 1880,
+          "changePct": -1.6376313,
+          "volume": 6750224
+        },
+        {
+          "ticker": "INFY.NS",
+          "name": "Infosys",
+          "ltp": 1151.3,
+          "changePct": -2.6796238,
+          "volume": 10015114
+        },
+        {
+          "ticker": "HINDALCO.NS",
+          "name": "Hindalco Industries",
+          "ltp": 923,
+          "changePct": 0.8192245,
+          "volume": 9791050
+        },
+        {
+          "ticker": "SBIN.NS",
+          "name": "State Bank of India",
+          "ltp": 1123.9,
+          "changePct": -1.1217173,
+          "volume": 7996060
+        },
+        {
+          "ticker": "TCS.NS",
+          "name": "Tata Consultancy Services",
+          "ltp": 2572.5,
+          "changePct": -2.5678918,
+          "volume": 3272501
+        },
+        {
+          "ticker": "AXISBANK.NS",
+          "name": "Axis Bank",
+          "ltp": 1380.1,
+          "changePct": -1.9815358,
+          "volume": 5674143
+        },
+        {
+          "ticker": "M&M.NS",
+          "name": "Mahindra & Mahindra",
+          "ltp": 3450,
+          "changePct": -1.0752689,
+          "volume": 2254367
+        }
+      ],
+      "near52wHigh": [
+        {
+          "ticker": "DLF.NS",
+          "name": "DLF",
+          "ltp": 805.45,
+          "pctFromHigh": 1.22
+        }
+      ],
+      "near52wLow": [
+        {
+          "ticker": "TATAPOWER.NS",
+          "name": "Tata Power",
+          "ltp": 320.05,
+          "pctFromLow": 0.3
+        }
+      ],
+      "volumeShockers": [
+        {
+          "ticker": "ADANIPORTS.NS",
+          "name": "Adani Ports & SEZ",
+          "volume": 6750224,
+          "avgVolume": 2832714,
+          "ratio": 2.38
+        }
+      ],
+      "sectorRanking": [
+        {
+          "sector": "Metal",
+          "changePct": 1.4
+        },
+        {
+          "sector": "Energy",
+          "changePct": 0.15
+        },
+        {
+          "sector": "Pharma",
+          "changePct": -0.4
+        },
+        {
+          "sector": "Bank",
+          "changePct": -0.78
+        },
+        {
+          "sector": "FMCG",
+          "changePct": -0.93
+        },
+        {
+          "sector": "Financial Services",
+          "changePct": -1.21
+        },
+        {
+          "sector": "Realty",
+          "changePct": -1.43
+        },
+        {
+          "sector": "Auto",
+          "changePct": -1.48
+        },
+        {
+          "sector": "IT",
+          "changePct": -1.88
+        }
+      ],
+      "fiiDii": null,
+      "news": [
+        {
+          "category": "macro_policy",
+          "items": [
+            {
+              "headline": "RBI Expected to Hike Interest Rates by 25 Bps; 50 Bps Hike Not Ruled Out",
+              "summary": "The Reserve Bank of India is widely anticipated to raise interest rates by 25 basis points to 5.75% at its December 4 MPC meeting, though some economists foresee a more aggressive 50 bps hike.",
+              "source": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-rate-hike-december-4-mpc-meeting/articleshow/105574010.cms",
+              "sentiment": "neutral"
+            },
+            {
+              "headline": "India's Q2 FY27 GDP Growth Data Due Today; Estimates Range 7.6-8%",
+              "summary": "India is set to release its second-quarter GDP growth data today, with consensus estimates predicting a strong expansion between 7.6% and 8%.",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/news/india/q2-fy27-gdp-data-release-today-economy-growth-outlook/articleshow/105574012.cms",
+              "sentiment": "bullish"
+            }
+          ]
+        },
+        {
+          "category": "global_cues",
+          "items": [
+            {
+              "headline": "Global Markets Mixed to Positive, Asian Indices Rally on AI Stocks",
+              "summary": "US markets closed higher, and Asian indices like Kospi and Nikkei 225 advanced in early trade, driven by a rebound in artificial intelligence-linked shares.",
+              "source": "Reuters",
+              "url": "https://www.reuters.com/markets/global-markets-update-ai-stocks-surge-asia/2026/11/30/",
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "Brent Crude Faces First Monthly Loss in Five Months Amid Geopolitical Watch",
+              "summary": "Brent crude oil prices are on track for their first monthly decline in five months, with ongoing geopolitical tensions in West Asia remaining a key monitoring factor.",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/markets/commodities/brent-crude-oil-prices-november-performance-geopolitical-risks/articleshow/105574015.cms",
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        {
+          "category": "earnings",
+          "items": [
+            {
+              "headline": "Bharti Airtel Reports 4% Sequential Revenue Rise in Q2 FY27",
+              "summary": "Bharti Airtel announced a 4% sequential increase in its consolidated revenue for the second quarter of FY27, indicating steady performance.",
+              "source": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/earnings/bharti-airtel-q2-fy27-revenue-up-4-seq-105574018.html",
+              "tickers": [
+                "BHARTIARTL.NS"
+              ],
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        {
+          "category": "sectoral",
+          "items": [
+            {
+              "headline": "FPIs Record Strong Inflows in November; MSCI India Weightage to Increase",
+              "summary": "Foreign Portfolio Investors made a strong comeback with record inflows into Indian equities in November, coinciding with an increase in India's weight in the MSCI EM Index, potentially attracting $2 billion.",
+              "source": "The Hindu BusinessLine",
+              "url": "https://www.thehindubusinessline.com/markets/fpi-inflows-msci-india-weightage-increase-november-2026/article67585000.ece",
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "LIC, Adani Green, Coforge Set to Enter MSCI Global Standard Index",
+              "summary": "Life Insurance Corporation of India (LIC), Adani Green Energy, and Coforge are slated to enter the MSCI Global Standard Index, which could lead to increased passive fund inflows for these stocks.",
+              "source": "ET Markets",
+              "url": "https://economictimes.indiatimes.com/markets/stocks/news/msci-index-rebalance-lic-adani-green-coforge-to-enter/articleshow/105574020.cms",
+              "tickers": [
+                "LIC.NS",
+                "ADANIGREEN.NS",
+                "COFORGE.NS"
+              ],
+              "sentiment": "bullish"
+            }
+          ]
+        },
+        {
+          "category": "corporate_actions",
+          "items": [
+            {
+              "headline": "BPCL Approves Rs 1,26,656 Crore Greenfield Refinery-Petrochem Complex",
+              "summary": "Bharat Petroleum Corporation Ltd (BPCL) has given the go-ahead for a massive greenfield refinery and petrochemical complex in Andhra Pradesh, involving an estimated gross capital expenditure of ₹1,26,656 crore.",
+              "source": "PTI",
+              "url": "https://www.ptinews.com/business/bpcl-approves-greenfield-refinery-petrochemical-complex-rs-126656-crore/609071.html",
+              "tickers": [
+                "BPCL.NS"
+              ],
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "KEC International Secures New Order Worth Rs 1,407 Crore, Boosting Order Book",
+              "summary": "KEC International has successfully bagged a new order valued at ₹1,407 crore, which increases its total order book to ₹17,586 crore, signaling strong business momentum.",
+              "source": "CNBCTV18",
+              "url": "https://www.cnbctv18.com/market/kec-international-bags-rs-1407-crore-order-book-rises/articleshow/105574025.cms",
+              "tickers": [
+                "KEC.NS"
+              ],
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "BAT Reportedly Planning to Exit ITC Hotels with $246 Million Stake Sale",
+              "summary": "British American Tobacco (BAT) is reportedly looking to sell its entire 6.3% stake in ITC Hotels via a block deal, valued at approximately $246 million, marking its complete divestment from the Indian hotel major.",
+              "source": "Times of India",
+              "url": "https://timesofindia.indiatimes.com/business/india-business/bat-to-sell-itc-hotels-stake-246-million/articleshow/105574030.cms",
+              "tickers": [
+                "ITC.NS"
+              ],
+              "sentiment": "neutral"
+            },
+            {
+              "headline": "Tata Group Stocks in Focus Ahead of Crucial Tata Sons Board Meeting",
+              "summary": "Tata Group stocks like TCS, Tata Steel, and Tata Motors will be closely watched as the Tata Sons board convenes to discuss key matters including ownership, governance, and a potential IPO.",
+              "source": "Mint",
+              "url": "https://www.livemint.com/market/tata-group-stocks-in-focus-tata-sons-board-meeting/articleshow/105574032.cms",
+              "tickers": [
+                "TCS.NS",
+                "TATASTEEL.NS",
+                "TATAMOTORS.NS"
+              ],
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        {
+          "category": "stocks_in_focus",
+          "items": [
+            {
+              "headline": "Lupin Receives US FDA Approval for Sitagliptin Tablets USP",
+              "summary": "Lupin has received US FDA approval and launched Sitagliptin Tablets USP, a significant development for the pharmaceutical company in the US market.",
+              "source": "PharmaBiz",
+              "url": "https://www.pharmabiz.com/news/lupin-gets-us-fda-approval-for-sitagliptin-tablets/76543.html",
+              "tickers": [
+                "LUPIN.NS"
+              ],
+              "sentiment": "bullish"
+            }
+          ]
+        }
+      ],
+      "streetRecommendations": [],
+      "corporateActions": [],
+      "derivatives": null,
+      "sentiment": {
+        "composite": 28,
+        "regime": "Fear",
+        "session": "morning",
+        "asOf": "2026-11-30T03:01:05.741Z",
+        "summary": "Defensive positioning dominates: institutional outflows and breadth deterioration counsel strict capital discipline.",
+        "categories": {
+          "breadth": {
+            "score": 8,
+            "regime": "Extreme Fear",
+            "label": "Breadth & Price Action",
+            "weight": 0.34,
+            "summary": "Pervasive market distribution (48 Declines vs 10 Advances, A/D 0.21)",
+            "metrics": {
+              "adRatio": 0.21,
+              "advances": 10,
+              "declines": 48,
+              "pctAdvancing": 17.2,
+              "near52wHighs": 1,
+              "near52wLows": 1
+            }
+          },
+          "flows": {
+            "score": 50,
+            "regime": "Neutral",
+            "label": "Institutional Flows",
+            "weight": 0.33,
+            "summary": "Neutral institutional flow (FII: +0 Cr, DII: +0 Cr)",
+            "metrics": {
+              "fiiNet": 0,
+              "diiNet": 0,
+              "totalNet": 0,
+              "asOf": null
+            }
+          },
+          "volatility": {
+            "score": 28,
+            "regime": "Fear",
+            "label": "Volatility & Risk Appetite",
+            "weight": 0.33,
+            "summary": "Elevated volatility & systemic risk (India VIX at 16.55, -1.7%)",
+            "metrics": {
+              "vix": 16.545,
+              "vixChangePct": -1.7225959,
+              "goldChangePct": 0.6487679,
+              "usdinrChangePct": 0
+            }
+          },
+          "derivatives": {
+            "score": 50,
+            "regime": "Neutral",
+            "label": "Derivatives & Options Skew",
+            "weight": 0,
+            "summary": "Derivatives Open Interest data pending / neutral baseline (PCR ~ 1.00)",
+            "metrics": {
+              "pcrOi": null,
+              "pcrVolume": null,
+              "available": "pending"
+            }
+          }
+        }
+      }
+    },
+    "outlook": "Indian equities witnessed a broad-based decline, with both NIFTY 50 and SENSEX closing over 1% lower amidst overwhelmingly negative market breadth. Most sectors faced selling pressure, particularly IT and Financial Services, while the Metal and Energy indices showed resilience. Investors should brace for a cautious open following yesterday's weak sentiment.",
+    "keyTakeaways": [
+      "NIFTY 50 (-1.07%) and SENSEX (-1.17%) experienced significant declines.",
+      "Market breadth was heavily skewed to the downside, with 10 advancers against 48 decliners.",
+      "Nifty Metal (+1.40%) and Nifty Energy (+0.15%) were the only positive sectoral performers.",
+      "Nifty IT (-1.88%) was a notable laggard, with TECHM.NS recording an unusual -51.1% loss.",
+      "Key losers included BAJAJ-AUTO.NS (-3.4%) and HCLTECH.NS (-3.0%), while VEDL.NS (+3.1%) and JSWSTEEL.NS (+1.4%) were top gainers."
+    ]
+  },
+  "emailSent": true,
+  "checksum": "sha256:e49c5a555c3d033393beeb5f7e73d217f01b7e034dfb212189f139d9d6ab751c"
+}
