@@ -9,6 +9,14 @@
       "checksum": "sha256:66999135d001c5d60585ca8d541e66f5c56e8cdd1e7d3cc274d27e634c7fbe1d"
     },
     {
+      "id": "daily-2026-12-01",
+      "type": "daily",
+      "dateKey": "2026-12-01",
+      "date": "2026-11-30",
+      "path": "reports/2026/11/daily/daily-2026-12-01.json",
+      "checksum": "sha256:e8a7dc2614c24caf4dbc1adbb31d7d6219782ab1d56e4cc879647d99d9242ad1"
+    },
+    {
       "id": "daily-2026-11-30",
       "type": "daily",
       "dateKey": "2026-11-30",
@@ -1330,7 +1338,7 @@
     }
   ],
   "latest": {
-    "daily": "daily-2026-11-30",
+    "daily": "daily-2026-12-01",
     "weekly": "weekly-2026-W49",
     "recap": "recap-2026-10-03",
     "monthly": "monthly-2026-11",
