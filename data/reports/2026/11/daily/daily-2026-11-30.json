@@ -3,107 +3,15 @@
   "id": "daily-2026-11-30",
   "type": "daily",
   "dateKey": "2026-11-30",
-  "generatedAt": "2026-11-30T10:16:05.040Z",
+  "generatedAt": "2026-11-30T12:19:46.285Z",
   "sourceData": {
-    "tickers": [
-      "ABREL.BO",
-      "AMBUJACEM.BO",
-      "BANDHANBNK.NS",
-      "BDL.BO",
-      "BEL.BO",
-      "BRITANNIA.BO",
-      "BSOFT.NS",
-      "CASTROLIND.NS",
-      "CENTRALBK.BO",
-      "DIXON.NS",
-      "EXIDEIND.NS",
-      "FIRSTCRY.BO",
-      "GMRAIRPORT.BO",
-      "GODREJCP.BO",
-      "HAVELLS.BO",
-      "HCLTECH.BO",
-      "HDFCBANK.NS",
-      "HINDUNILVR.BO",
-      "INFY.BO",
-      "IRCTC.NS",
-      "IREDA.NS",
-      "ITC.BO",
-      "ITCHOTELS.BO",
-      "JWL.NS",
-      "KAMATHOTEL.NS",
-      "LICI.BO",
-      "LODHA.NS",
-      "M&M.NS",
-      "MAGADSUGAR.NS",
-      "MANKIND.NS",
-      "MAXHEALTH.BO",
-      "NEWGEN.BO",
-      "NHPC.BO",
-      "ONGC.BO",
-      "PRESTIGE.BO",
-      "PSB.BO",
-      "RELIANCE.NS",
-      "SBIN.NS",
-      "TATASTEEL.BO",
-      "TCS.BO",
-      "TMPV.BO",
-      "ULTRACEMCO.BO",
-      "VBL.NS",
-      "VMM.BO",
-      "WIPRO.BO"
-    ],
-    "priceSnapshot": {
-      "ABREL.BO": 1288.95,
-      "AMBUJACEM.BO": 392.5,
-      "BANDHANBNK.NS": 169.36,
-      "BDL.BO": 1121,
-      "BEL.BO": 411.6,
-      "BRITANNIA.BO": 5000,
-      "BSOFT.NS": 296.65,
-      "CASTROLIND.NS": 188.66,
-      "CENTRALBK.BO": 33.62,
-      "DIXON.NS": 13049,
-      "EXIDEIND.NS": 393.3,
-      "FIRSTCRY.BO": 168.35,
-      "GMRAIRPORT.BO": 102,
-      "GODREJCP.BO": 918.5,
-      "HAVELLS.BO": 1124,
-      "HCLTECH.BO": 1437.3,
-      "HDFCBANK.NS": 874.3,
-      "HINDUNILVR.BO": 2166,
-      "INFY.BO": 1184.2,
-      "IRCTC.NS": 457.95,
-      "IREDA.NS": 128.21,
-      "ITC.BO": 310.5,
-      "ITCHOTELS.BO": 196.5,
-      "JWL.NS": 213.12,
-      "KAMATHOTEL.NS": 223.58,
-      "LICI.BO": 409.7,
-      "LODHA.NS": 1291.8,
-      "M&M.NS": 3500,
-      "MAGADSUGAR.NS": 546.9,
-      "MANKIND.NS": 2730,
-      "MAXHEALTH.BO": 1057,
-      "NEWGEN.BO": 416,
-      "NHPC.BO": 78.02,
-      "ONGC.BO": 223.85,
-      "PRESTIGE.BO": 1850,
-      "PSB.BO": 21.22,
-      "RELIANCE.NS": 1383.4,
-      "SBIN.NS": 1164.5,
-      "TATASTEEL.BO": 165.6,
-      "TCS.BO": 2604,
-      "TMPV.BO": 261.5,
-      "ULTRACEMCO.BO": 12800,
-      "VBL.NS": 440.1,
-      "VMM.BO": 99.5,
-      "WIPRO.BO": 193.8
-    },
-    "searchTimestamp": "2026-11-30T10:16:05.040Z"
+    "tickers": [],
+    "priceSnapshot": {},
+    "searchTimestamp": "2026-11-30T12:19:46.285Z"
   },
   "content": {
     "snapshot": {
-      "asOf": "2026-11-30T10:16:05.040Z",
+      "asOf": "2026-11-30T12:19:46.285Z",
       "window": "1d",
       "indianIndices": [
         {
@@ -196,50 +104,54 @@
         {
           "name": "Nikkei 225",
           "symbol": "^N225",
-          "ltp": 59465.29,
-          "changePct": 1.2845604
+          "ltp": 60070.75,
+          "changePct": 2.315815
         },
         {
           "name": "Hang Seng",
           "symbol": "^HSI",
-          "ltp": 22726.59,
-          "changePct": 0.14021428
+          "ltp": 22902.43,
+          "changePct": 0.9150133
         },
         {
           "name": "FTSE 100",
           "symbol": "^FTSE",
-          "ltp": 10698.81,
-          "changePct": 0.8436915
+          "ltp": 10712.86,
+          "changePct": 0.13133033
         }
       ],
       "commodities": [
         {
           "name": "Gold",
-          "value": 3692.3,
-          "changePct": 0.6487679
+          "value": 3669.6,
+          "changePct": 0.029987669
         },
         {
           "name": "Silver",
-          "value": 44.28,
-          "changePct": 1.3225919
+          "value": 43.855,
+          "changePct": 0.3500981
         },
         {
           "name": "Crude Oil",
-          "value": 83.55,
-          "changePct": 0.5657212
+          "value": 83.56,
+          "changePct": 0.5777512
         }
       ],
       "currencies": [
         {
           "pair": "USD/INR",
-          "value": 92.98,
-          "changePct": 0
+          "value": 92.32,
+          "changePct": -0.709834
         }
       ],
-      "bondYield": null,
+      "bondYield": {
+        "name": "India 10Y",
+        "value": 7.29,
+        "changeBps": 7
+      },
       "vix": {
         "value": 16.155,
-        "changePct": -2.3469198
+        "changePct": -2.357204
       },
       "breadth": {
         "advances": 44,
@@ -605,24 +517,27 @@
           "changePct": 0.85
         }
       ],
-      "fiiDii": null,
+      "fiiDii": {
+        "fiiNet": 1634.33,
+        "diiNet": -556.42,
+        "unit": "crore",
+        "asOf": "2026-11-27"
+      },
       "news": [
         {
           "category": "macro_policy",
           "items": [
             {
-              "headline": "RBI Expected to Hike Interest Rates by 25 Bps; 50 Bps Hike Not Ruled Out",
-              "summary": "The Reserve Bank of India is widely anticipated to raise interest rates by 25 basis points to 5.75% at its December 4 MPC meeting, though some economists foresee a more aggressive 50 bps hike.",
+              "headline": "India's Retail Inflation Exceeds RBI Tolerance Limit, Rate Hike Expected",
+              "summary": "India's CPI rose to 6.09% in October 2026, driven by food inflation, surpassing RBI's 6% upper limit. Economists anticipate a 25-50 basis point interest rate hike by the RBI in its upcoming December meeting.",
               "source": "Economic Times",
-              "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-rate-hike-december-4-mpc-meeting/articleshow/105574010.cms",
-              "sentiment": "neutral"
+              "sentiment": "bearish"
             },
             {
-              "headline": "India's Q2 FY27 GDP Growth Data Due Today; Estimates Range 7.6-8%",
-              "summary": "India is set to release its second-quarter GDP growth data today, with consensus estimates predicting a strong expansion between 7.6% and 8%.",
+              "headline": "Finance Ministry Projects Continued Economic Growth, Flags Inflation Risks",
+              "summary": "The Finance Ministry expects India's economy to maintain growth momentum into Q3 FY27, with Q2 FY27 GDP estimated at 7.35%. However, it warns of persistent inflation risks from food prices and festive demand.",
               "source": "Livemint",
-              "url": "https://www.livemint.com/news/india/q2-fy27-gdp-data-release-today-economy-growth-outlook/articleshow/105574012.cms",
-              "sentiment": "bullish"
+              "sentiment": "neutral"
             }
           ]
         },
@@ -630,18 +545,16 @@
           "category": "global_cues",
           "items": [
             {
-              "headline": "Global Markets Mixed to Positive, Asian Indices Rally on AI Stocks",
-              "summary": "US markets closed higher, and Asian indices like Kospi and Nikkei 225 advanced in early trade, driven by a rebound in artificial intelligence-linked shares.",
+              "headline": "Global Markets Rally, FIIs Inject Record Funds into Indian Equities in November",
+              "summary": "US and Asian equity markets closed higher, with the S&P 500 recording its strongest weekly performance since April 2025. Foreign Institutional Investors (FIIs) pumped a record ₹1.54 lakh crore into Indian equities in November.",
               "source": "Reuters",
-              "url": "https://www.reuters.com/markets/global-markets-update-ai-stocks-surge-asia/2026/11/30/",
               "sentiment": "bullish"
             },
             {
-              "headline": "Brent Crude Faces First Monthly Loss in Five Months Amid Geopolitical Watch",
-              "summary": "Brent crude oil prices are on track for their first monthly decline in five months, with ongoing geopolitical tensions in West Asia remaining a key monitoring factor.",
-              "source": "Business Standard",
-              "url": "https://www.business-standard.com/markets/commodities/brent-crude-oil-prices-november-performance-geopolitical-risks/articleshow/105574015.cms",
-              "sentiment": "neutral"
+              "headline": "Brent Crude Prices Edge Towards $96, Posing Variable for India's Economy",
+              "summary": "Brent crude oil prices were trading near $95-$96 per barrel. As an import-dependent economy, rising oil prices remain an important variable for India.",
+              "source": "Bloomberg",
+              "sentiment": "bearish"
             }
           ]
         },
@@ -649,14 +562,33 @@
           "category": "earnings",
           "items": [
             {
-              "headline": "Bharti Airtel Reports 4% Sequential Revenue Rise in Q2 FY27",
-              "summary": "Bharti Airtel announced a 4% sequential increase in its consolidated revenue for the second quarter of FY27, indicating steady performance.",
-              "source": "Moneycontrol",
-              "url": "https://www.moneycontrol.com/news/business/earnings/bharti-airtel-q2-fy27-revenue-up-4-seq-105574018.html",
+              "headline": "Q2 FY27 Corporate Earnings Exceed Expectations, Nifty PAT Hits 17-Quarter High",
+              "summary": "Indian corporate earnings for Q2 FY27 delivered a stronger-than-expected performance, with Nifty Profit After Tax (PAT) hitting a 17-quarter high. BFSI, Metals, Oil & Gas, and Automobiles were key growth drivers.",
+              "source": "Motilal Oswal Financial Services",
               "tickers": [
-                "BHARTIARTL.NS"
+                "NIFTY",
+                "NIFTYBANK.NS",
+                "NIFTYMETAL.NS"
               ],
-              "sentiment": "neutral"
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "Reliance Industries Reports Strong Q2 FY27 Revenue and Profit Growth",
+              "summary": "Reliance Industries saw revenue grow 28.6% and net profit surge 40.6% year-on-year in Q2 FY27, contributing significantly to overall market earnings performance.",
+              "source": "Economic Times",
+              "tickers": [
+                "RELIANCE.NS"
+              ],
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "India Nippon Electricals Net Profit Declines Amidst Margin Pressures",
+              "summary": "India Nippon Electricals reported a 6% YoY decline in net profit to ₹21.81 crore for Q2 FY27, despite a 27.1% increase in revenue from operations, primarily due to margin pressures.",
+              "source": "Business Standard",
+              "tickers": [
+                "NIPPOIELEC.NS"
+              ],
+              "sentiment": "bearish"
             }
           ]
         },
@@ -664,21 +596,14 @@
           "category": "sectoral",
           "items": [
             {
-              "headline": "FPIs Record Strong Inflows in November; MSCI India Weightage to Increase",
-              "summary": "Foreign Portfolio Investors made a strong comeback with record inflows into Indian equities in November, coinciding with an increase in India's weight in the MSCI EM Index, potentially attracting $2 billion.",
-              "source": "The Hindu BusinessLine",
-              "url": "https://www.thehindubusinessline.com/markets/fpi-inflows-msci-india-weightage-increase-november-2026/article67585000.ece",
-              "sentiment": "bullish"
-            },
-            {
-              "headline": "LIC, Adani Green, Coforge Set to Enter MSCI Global Standard Index",
-              "summary": "Life Insurance Corporation of India (LIC), Adani Green Energy, and Coforge are slated to enter the MSCI Global Standard Index, which could lead to increased passive fund inflows for these stocks.",
-              "source": "ET Markets",
-              "url": "https://economictimes.indiatimes.com/markets/stocks/news/msci-index-rebalance-lic-adani-green-coforge-to-enter/articleshow/105574020.cms",
+              "headline": "Banking, IT, and Metals Lead Broad-Based Market Rally on Strong Buying Interest",
+              "summary": "Most sectors, including Banking (+1.67%), IT (+1.68%), and Metals, witnessed strong buying interest on November 30, 2026. Realty, PSU banks, Pharma, and Financial Services also advanced, indicating a broad-based rally.",
+              "source": "Moneycontrol",
               "tickers": [
-                "LIC.NS",
-                "ADANIGREEN.NS",
-                "COFORGE.NS"
+                "NIFTYBANK.NS",
+                "NIFTYIT.NS",
+                "NIFTYMETAL.NS",
+                "NIFTYPSUBANK.NS"
               ],
               "sentiment": "bullish"
             }
@@ -688,44 +613,17 @@
           "category": "corporate_actions",
           "items": [
             {
-              "headline": "BPCL Approves Rs 1,26,656 Crore Greenfield Refinery-Petrochem Complex",
-              "summary": "Bharat Petroleum Corporation Ltd (BPCL) has given the go-ahead for a massive greenfield refinery and petrochemical complex in Andhra Pradesh, involving an estimated gross capital expenditure of ₹1,26,656 crore.",
-              "source": "PTI",
-              "url": "https://www.ptinews.com/business/bpcl-approves-greenfield-refinery-petrochemical-complex-rs-126656-crore/609071.html",
-              "tickers": [
-                "BPCL.NS"
-              ],
+              "headline": "CredAble Acquires Majority Stake in AI Regtech Reql to Expand AI Suite",
+              "summary": "Indian fintech CredAble acquired a 70% majority stake in Mumbai-based AI-focused regtech Reql, aiming to expand its AI-native suite and projecting Reql to account for 25% of consolidated revenue in 24-36 months.",
+              "source": "Livemint",
               "sentiment": "bullish"
             },
             {
-              "headline": "KEC International Secures New Order Worth Rs 1,407 Crore, Boosting Order Book",
-              "summary": "KEC International has successfully bagged a new order valued at ₹1,407 crore, which increases its total order book to ₹17,586 crore, signaling strong business momentum.",
-              "source": "CNBCTV18",
-              "url": "https://www.cnbctv18.com/market/kec-international-bags-rs-1407-crore-order-book-rises/articleshow/105574025.cms",
+              "headline": "Deutsche Bank and PNB Partner to Finance Corporate Acquisitions in India",
+              "summary": "Deutsche Bank and Punjab National Bank (PNB) have inked a pact to collaborate on financing corporate acquisitions within India.",
+              "source": "Business Standard",
               "tickers": [
-                "KEC.NS"
-              ],
-              "sentiment": "bullish"
-            },
-            {
-              "headline": "BAT Reportedly Planning to Exit ITC Hotels with $246 Million Stake Sale",
-              "summary": "British American Tobacco (BAT) is reportedly looking to sell its entire 6.3% stake in ITC Hotels via a block deal, valued at approximately $246 million, marking its complete divestment from the Indian hotel major.",
-              "source": "Times of India",
-              "url": "https://timesofindia.indiatimes.com/business/india-business/bat-to-sell-itc-hotels-stake-246-million/articleshow/105574030.cms",
-              "tickers": [
-                "ITC.NS"
-              ],
-              "sentiment": "neutral"
-            },
-            {
-              "headline": "Tata Group Stocks in Focus Ahead of Crucial Tata Sons Board Meeting",
-              "summary": "Tata Group stocks like TCS, Tata Steel, and Tata Motors will be closely watched as the Tata Sons board convenes to discuss key matters including ownership, governance, and a potential IPO.",
-              "source": "Mint",
-              "url": "https://www.livemint.com/market/tata-group-stocks-in-focus-tata-sons-board-meeting/articleshow/105574032.cms",
-              "tickers": [
-                "TCS.NS",
-                "TATASTEEL.NS",
-                "TATAMOTORS.NS"
+                "PNB.NS"
               ],
               "sentiment": "neutral"
             }
@@ -735,33 +633,160 @@
           "category": "stocks_in_focus",
           "items": [
             {
-              "headline": "Lupin Receives US FDA Approval for Sitagliptin Tablets USP",
-              "summary": "Lupin has received US FDA approval and launched Sitagliptin Tablets USP, a significant development for the pharmaceutical company in the US market.",
-              "source": "PharmaBiz",
-              "url": "https://www.pharmabiz.com/news/lupin-gets-us-fda-approval-for-sitagliptin-tablets/76543.html",
+              "headline": "Heavyweights Kotak Mahindra Bank, ICICI Bank, Infosys Lead Nifty Gainers",
+              "summary": "Key heavyweights such as Kotak Mahindra Bank, HDFC Life Insurance, ICICI Bank, Hindustan Unilever, Infosys, and Adani Enterprises were among the top Nifty gainers, driving market momentum. Bharti Airtel and Bank of Baroda also saw significant gains.",
+              "source": "NSE",
               "tickers": [
-                "LUPIN.NS"
+                "KOTAKBANK.NS",
+                "HDFCLIFE.NS",
+                "ICICIBANK.NS",
+                "INFY.NS",
+                "ADANIENT.NS"
               ],
               "sentiment": "bullish"
+            },
+            {
+              "headline": "Tata Consumer Products, Bajaj Auto Face Selling Pressure; Close Lower",
+              "summary": "Tata Consumer Products fell 3.71%, Bajaj Auto declined 1.98%, and InterGlobe Aviation, Max Healthcare, and Dr Reddy's Laboratories also ended lower, indicating selling pressure.",
+              "source": "Economic Times",
+              "tickers": [
+                "TATACONSUM.NS",
+                "BAJAJ-AUTO.NS",
+                "INDIGO.NS",
+                "MAXHEALTH.NS"
+              ],
+              "sentiment": "bearish"
             }
           ]
         }
       ],
-      "streetRecommendations": [],
-      "corporateActions": [],
-      "derivatives": null,
+      "streetRecommendations": [
+        {
+          "ticker": "ARVIND.NS",
+          "name": "Arvind Ltd",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 670,
+          "rationale": "The company is transitioning to garments and advanced materials, with management guiding for strong revenue growth and margin expansion."
+        },
+        {
+          "ticker": "BAJFINANCE.NS",
+          "name": "Bajaj Finance",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 1250,
+          "rationale": "Bajaj Finance boasts a diversified lending franchise, strong underwriting, and operating efficiencies supporting sustained growth."
+        },
+        {
+          "ticker": "LT.NS",
+          "name": "Larsen & Toubro",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 4700,
+          "rationale": "Strong infrastructure execution and modular fabrication are helping Larsen & Toubro overcome Middle East uncertainty, leading to a revised target price."
+        },
+        {
+          "ticker": "PBFINTECH.NS",
+          "name": "PB Fintech",
+          "brokerage": "Jefferies",
+          "action": "buy",
+          "target": 1540,
+          "rationale": "Jefferies analyzed the possible impact of changes to insurance distribution regulations and sees significant upside for PB Fintech."
+        },
+        {
+          "ticker": "TATASTEEL.NS",
+          "name": "Tata Steel",
+          "brokerage": "Jefferies",
+          "action": "buy",
+          "target": 240,
+          "rationale": "The proposed transaction with APL Apollo is expected to expand Tata Steel's downstream operations, indicating strong growth prospects."
+        },
+        {
+          "ticker": "ICICIBANK.NS",
+          "name": "ICICI Bank",
+          "brokerage": "Jefferies",
+          "action": "buy",
+          "target": 1880,
+          "rationale": "ICICI Bank is among Jefferies' preferred large-cap banking stocks due to lower exposure to riskier lending segments and manageable SME and unsecured retail loans."
+        },
+        {
+          "ticker": "INDIGO.NS",
+          "name": "InterGlobe Aviation",
+          "brokerage": "ICICI Securities",
+          "action": "buy",
+          "target": 5900,
+          "rationale": "InterGlobe Aviation has shown a price breakout accompanied by fresh long additions, indicating positive momentum."
+        }
+      ],
+      "corporateActions": [
+        {
+          "ticker": "TECHM",
+          "name": "Tech Mahindra Ltd.",
+          "type": "bonus",
+          "date": "2026-11-30"
+        },
+        {
+          "ticker": "INTERARCH",
+          "name": "Interarch Building Solutions Ltd.",
+          "type": "split",
+          "date": "2026-11-30"
+        },
+        {
+          "ticker": "ALTIUS",
+          "name": "Altius Telecom Infrastructure Trust",
+          "type": "dividend",
+          "date": "2026-11-29"
+        },
+        {
+          "ticker": "SPAPL",
+          "name": "S. P. Apparels Limited",
+          "type": "split",
+          "date": "2026-12-10"
+        },
+        {
+          "ticker": "BOSCHLTD",
+          "name": "Bosch",
+          "type": "split",
+          "date": "2026-12-23"
+        },
+        {
+          "ticker": "BOSCHLTD",
+          "name": "Bosch",
+          "type": "bonus",
+          "date": "2026-12-23"
+        },
+        {
+          "ticker": "FUSIONCX",
+          "name": "Fusion CX Ltd.",
+          "type": "dividend",
+          "date": "2026-11-27"
+        },
+        {
+          "ticker": "VARVEE",
+          "name": "Varvee Global",
+          "type": "split",
+          "date": "2026-11-27"
+        }
+      ],
+      "derivatives": {
+        "pcrOi": 0.74,
+        "pcrVolume": 1.06,
+        "callVolumePct": 0.51,
+        "putVolumePct": 0.49,
+        "asOf": "2026-11-27"
+      },
       "sentiment": {
-        "composite": 64,
+        "composite": 69,
         "regime": "Greed",
-        "session": "closing",
-        "asOf": "2026-11-30T10:16:05.040Z",
+        "session": "morning",
+        "asOf": "2026-11-30T12:19:46.285Z",
         "summary": "Risk-on expansion: broad cash participation and healthy institutional accumulation support trend continuation.",
         "categories": {
           "breadth": {
             "score": 98,
             "regime": "Extreme Greed",
             "label": "Breadth & Price Action",
-            "weight": 0.34,
+            "weight": 0.25,
             "summary": "Bullish breadth expansion (44 Adv / 14 Dec, A/D 3.14, 7 near 52W highs)",
             "metrics": {
               "adRatio": 3.14,
@@ -773,53 +798,55 @@
             }
           },
           "flows": {
-            "score": 50,
-            "regime": "Neutral",
+            "score": 71,
+            "regime": "Greed",
             "label": "Institutional Flows",
-            "weight": 0.33,
-            "summary": "Neutral institutional flow (FII: +0 Cr, DII: +0 Cr)",
+            "weight": 0.25,
+            "summary": "Strong institutional accumulation (FII: +₹1,634.33 Cr)",
             "metrics": {
-              "fiiNet": 0,
-              "diiNet": 0,
-              "totalNet": 0,
-              "asOf": null
+              "fiiNet": 1634.33,
+              "diiNet": -556.42,
+              "totalNet": 1077.9099999999999,
+              "asOf": "2026-11-27"
             }
           },
           "volatility": {
-            "score": 43,
+            "score": 37,
             "regime": "Fear",
             "label": "Volatility & Risk Appetite",
-            "weight": 0.33,
+            "weight": 0.25,
             "summary": "Normal market volatility (India VIX at 16.16)",
             "metrics": {
               "vix": 16.155,
-              "vixChangePct": -2.3469198,
-              "goldChangePct": 0.6487679,
-              "usdinrChangePct": 0
+              "vixChangePct": -2.357204,
+              "goldChangePct": 0.029987669,
+              "usdinrChangePct": -0.709834
             }
           },
           "derivatives": {
-            "score": 50,
-            "regime": "Neutral",
+            "score": 71,
+            "regime": "Greed",
             "label": "Derivatives & Options Skew",
-            "weight": 0,
-            "summary": "Derivatives Open Interest data pending / neutral baseline (PCR ~ 1.00)",
+            "weight": 0.25,
+            "summary": "Complacent call-dominated options posture (Nifty PCR low at 0.74, froth elevated)",
             "metrics": {
-              "pcrOi": null,
-              "pcrVolume": null,
-              "available": "pending"
+              "pcrOi": 0.74,
+              "pcrVolume": 1.06,
+              "callVolumePct": 0.51,
+              "putVolumePct": 0.49
             }
           }
         }
       }
     },
-    "outlook": "Indian equities witnessed a broad-based decline, with both NIFTY 50 and SENSEX closing over 1% lower amidst overwhelmingly negative market breadth. Most sectors faced selling pressure, particularly IT and Financial Services, while the Metal and Energy indices showed resilience. Investors should brace for a cautious open following yesterday's weak sentiment.",
+    "outlook": "The Indian market is poised for a strong opening, building on yesterday's significant rally where NIFTY and SENSEX surged over 2%. Broad-based participation, reflected in strong market breadth and robust FII inflows, suggests continued bullish sentiment. Financials, Realty, Pharma, and IT sectors are expected to remain in focus after leading yesterday's gains.",
     "keyTakeaways": [
-      "NIFTY 50 (-1.07%) and SENSEX (-1.17%) experienced significant declines.",
-      "Market breadth was heavily skewed to the downside, with 10 advancers against 48 decliners.",
-      "Nifty Metal (+1.40%) and Nifty Energy (+0.15%) were the only positive sectoral performers.",
-      "Nifty IT (-1.88%) was a notable laggard, with TECHM.NS recording an unusual -51.1% loss.",
-      "Key losers included BAJAJ-AUTO.NS (-3.4%) and HCLTECH.NS (-3.0%), while VEDL.NS (+3.1%) and JSWSTEEL.NS (+1.4%) were top gainers."
+      "NIFTY 50 closed up 2.12% at 26150.55, SENSEX gained 2.02%, indicating strong bullish momentum.",
+      "Market breadth was very strong with 44 advances against 14 declines.",
+      "Banking (+2.77%), Realty (+2.73%), and Financial Services (+2.61%) were the top performing sectors.",
+      "FIIs recorded significant net buying of 1634.33 crore.",
+      "ICICI Bank (+5.8%) and Divi's Lab (+5.2%) were among the top individual stock performers.",
+      "FMCG stocks like Tata Consumer (-3.7%) and Dabur (-1.7%) faced selling pressure."
     ],
     "retro": {
       "date": "2026-11-30",
@@ -1200,5 +1227,5 @@
     }
   },
   "emailSent": true,
-  "checksum": "sha256:5a136d052d419c07561d9174381a1fa215af34673003a729a7070fbe1283484a"
+  "checksum": "sha256:08261d06373c44959cec429f06d56cb4fdc04758d11088e0e61418002dca453d"
 }
