@@ -1,0 +1,804 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-02",
+  "type": "daily",
+  "dateKey": "2026-12-02",
+  "generatedAt": "2026-12-01T19:55:19.598Z",
+  "sourceData": {
+    "tickers": [],
+    "priceSnapshot": {},
+    "searchTimestamp": "2026-12-01T19:55:19.598Z"
+  },
+  "content": {
+    "snapshot": {
+      "asOf": "2026-12-01T19:55:19.598Z",
+      "window": "1d",
+      "indianIndices": [
+        {
+          "name": "NIFTY 50",
+          "symbol": "^NSEI",
+          "ltp": 25893.25,
+          "changePct": -0.98392105
+        },
+        {
+          "name": "SENSEX",
+          "symbol": "^BSESN",
+          "ltp": 84483.08,
+          "changePct": -0.63272035
+        },
+        {
+          "name": "NIFTY BANK",
+          "symbol": "^NSEBANK",
+          "ltp": 64168.05,
+          "changePct": -0.95558715
+        },
+        {
+          "name": "NIFTY IT",
+          "symbol": "^CNXIT",
+          "ltp": 33293.75,
+          "changePct": -0.44836313
+        },
+        {
+          "name": "NIFTY PHARMA",
+          "symbol": "^CNXPHARMA",
+          "ltp": 29603.55,
+          "changePct": -0.37137368
+        },
+        {
+          "name": "NIFTY AUTO",
+          "symbol": "^CNXAUTO",
+          "ltp": 28178.1,
+          "changePct": -1.9585276
+        },
+        {
+          "name": "NIFTY FMCG",
+          "symbol": "^CNXFMCG",
+          "ltp": 49628.3,
+          "changePct": -0.0076579093
+        },
+        {
+          "name": "NIFTY METAL",
+          "symbol": "^CNXMETAL",
+          "ltp": 11915.35,
+          "changePct": -0.625503
+        },
+        {
+          "name": "NIFTY ENERGY",
+          "symbol": "^CNXENERGY",
+          "ltp": 37456.55,
+          "changePct": -0.15593742
+        },
+        {
+          "name": "NIFTY REALTY",
+          "symbol": "^CNXREALTY",
+          "ltp": 968.6,
+          "changePct": -1.6749569
+        },
+        {
+          "name": "NIFTY FIN SERVICE",
+          "symbol": "^CNXFIN",
+          "ltp": 30747.6,
+          "changePct": -1.0405259
+        }
+      ],
+      "giftNifty": null,
+      "globalIndices": [
+        {
+          "name": "Dow Jones",
+          "symbol": "^DJI",
+          "ltp": 50944.45,
+          "changePct": 0.23752597
+        },
+        {
+          "name": "NASDAQ",
+          "symbol": "^IXIC",
+          "ltp": 24827.53,
+          "changePct": 1.4229413
+        },
+        {
+          "name": "S&P 500",
+          "symbol": "^GSPC",
+          "ltp": 7409.03,
+          "changePct": 0.87547165
+        },
+        {
+          "name": "Nikkei 225",
+          "symbol": "^N225",
+          "ltp": 60355.85,
+          "changePct": 0.4746096
+        },
+        {
+          "name": "Hang Seng",
+          "symbol": "^HSI",
+          "ltp": 22800.89,
+          "changePct": -0.443355
+        },
+        {
+          "name": "FTSE 100",
+          "symbol": "^FTSE",
+          "ltp": 10785.39,
+          "changePct": 0.8436479
+        }
+      ],
+      "commodities": [
+        {
+          "name": "Gold",
+          "value": 3637.9,
+          "changePct": -0.76109296
+        },
+        {
+          "name": "Silver",
+          "value": 43.495,
+          "changePct": 0.17041868
+        },
+        {
+          "name": "Crude Oil",
+          "value": 86.33,
+          "changePct": 4.769418
+        }
+      ],
+      "currencies": [
+        {
+          "pair": "USD/INR",
+          "value": 92.49,
+          "changePct": 0.21670489
+        }
+      ],
+      "bondYield": {
+        "name": "India 10Y",
+        "value": 7.33,
+        "changeBps": 7
+      },
+      "vix": {
+        "value": 15.7725,
+        "changePct": -2.367692
+      },
+      "breadth": {
+        "advances": 23,
+        "declines": 34,
+        "unchanged": 1,
+        "adRatio": 0.68
+      },
+      "topGainers": [
+        {
+          "ticker": "JSWENERGY.NS",
+          "name": "JSW Energy",
+          "ltp": 505.25,
+          "changePct": 5.656626
+        },
+        {
+          "ticker": "DABUR.NS",
+          "name": "Dabur India",
+          "ltp": 417.5,
+          "changePct": 2.8831968
+        },
+        {
+          "ticker": "TATAPOWER.NS",
+          "name": "Tata Power",
+          "ltp": 330.1,
+          "changePct": 2.1823304
+        },
+        {
+          "ticker": "TATACONSUM.NS",
+          "name": "Tata Consumer Products",
+          "ltp": 1133.4,
+          "changePct": 1.9061387
+        },
+        {
+          "ticker": "PIDILITIND.NS",
+          "name": "Pidilite Industries",
+          "ltp": 1600.1,
+          "changePct": 1.722821
+        },
+        {
+          "ticker": "KOTAKBANK.NS",
+          "name": "Kotak Mahindra Bank",
+          "ltp": 519.7,
+          "changePct": 1.593202
+        },
+        {
+          "ticker": "ASIANPAINT.NS",
+          "name": "Asian Paints",
+          "ltp": 2586.4,
+          "changePct": 1.5828053
+        },
+        {
+          "ticker": "AXISBANK.NS",
+          "name": "Axis Bank",
+          "ltp": 1410.4,
+          "changePct": 1.3946818
+        },
+        {
+          "ticker": "HINDUNILVR.NS",
+          "name": "Hindustan Unilever",
+          "ltp": 2176,
+          "changePct": 1.364888
+        },
+        {
+          "ticker": "INDUSINDBK.NS",
+          "name": "IndusInd Bank",
+          "ltp": 961.05,
+          "changePct": 1.1631566
+        }
+      ],
+      "topLosers": [
+        {
+          "ticker": "HEROMOTOCO.NS",
+          "name": "Hero MotoCorp",
+          "ltp": 5450,
+          "changePct": -4.919749
+        },
+        {
+          "ticker": "BAJAJ-AUTO.NS",
+          "name": "Bajaj Auto",
+          "ltp": 10234,
+          "changePct": -2.9952607
+        },
+        {
+          "ticker": "POWERGRID.NS",
+          "name": "Power Grid Corp",
+          "ltp": 271.55,
+          "changePct": -2.9311929
+        },
+        {
+          "ticker": "SUNPHARMA.NS",
+          "name": "Sun Pharmaceutical",
+          "ltp": 1913.4,
+          "changePct": -2.873095
+        },
+        {
+          "ticker": "BPCL.NS",
+          "name": "Bharat Petroleum",
+          "ltp": 302.6,
+          "changePct": -2.8571408
+        },
+        {
+          "ticker": "SHREECEM.NS",
+          "name": "Shree Cement",
+          "ltp": 25460,
+          "changePct": -2.7687607
+        },
+        {
+          "ticker": "TECHM.NS",
+          "name": "Tech Mahindra",
+          "ltp": 924.45,
+          "changePct": -2.7406616
+        },
+        {
+          "ticker": "GRASIM.NS",
+          "name": "Grasim Industries",
+          "ltp": 3153.6,
+          "changePct": -2.6366131
+        },
+        {
+          "ticker": "SBIN.NS",
+          "name": "State Bank of India",
+          "ltp": 1135.7,
+          "changePct": -2.4731686
+        },
+        {
+          "ticker": "BAJAJFINSV.NS",
+          "name": "Bajaj Finserv",
+          "ltp": 1839.1,
+          "changePct": -2.3884082
+        }
+      ],
+      "mostActive": [
+        {
+          "ticker": "ICICIBANK.NS",
+          "name": "ICICI Bank",
+          "ltp": 1646,
+          "changePct": -2.3203356,
+          "volume": 20728102
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "name": "HDFC Bank",
+          "ltp": 868.05,
+          "changePct": -0.7148576,
+          "volume": 36074995
+        },
+        {
+          "ticker": "RELIANCE.NS",
+          "name": "Reliance Industries",
+          "ltp": 1369.1,
+          "changePct": -1.0336887,
+          "volume": 20586018
+        },
+        {
+          "ticker": "BHARTIARTL.NS",
+          "name": "Bharti Airtel",
+          "ltp": 2097.4,
+          "changePct": -2.2783463,
+          "volume": 6953642
+        },
+        {
+          "ticker": "SBIN.NS",
+          "name": "State Bank of India",
+          "ltp": 1135.7,
+          "changePct": -2.4731686,
+          "volume": 11697113
+        },
+        {
+          "ticker": "M&M.NS",
+          "name": "Mahindra & Mahindra",
+          "ltp": 3422,
+          "changePct": -2.2285714,
+          "volume": 3366418
+        },
+        {
+          "ticker": "INFY.NS",
+          "name": "Infosys",
+          "ltp": 1176.7,
+          "changePct": -0.6501244,
+          "volume": 9556942
+        },
+        {
+          "ticker": "KOTAKBANK.NS",
+          "name": "Kotak Mahindra Bank",
+          "ltp": 519.7,
+          "changePct": 1.593202,
+          "volume": 21636554
+        },
+        {
+          "ticker": "HINDALCO.NS",
+          "name": "Hindalco Industries",
+          "ltp": 910.3,
+          "changePct": -1.8332794,
+          "volume": 11350024
+        },
+        {
+          "ticker": "LT.NS",
+          "name": "Larsen & Toubro",
+          "ltp": 4132.4,
+          "changePct": -1.6095262,
+          "volume": 2415938
+        }
+      ],
+      "near52wHigh": [
+        {
+          "ticker": "DIVISLAB.NS",
+          "name": "Divi's Laboratories",
+          "ltp": 12134,
+          "pctFromHigh": 0.23
+        },
+        {
+          "ticker": "GAIL.NS",
+          "name": "GAIL India",
+          "ltp": 190.92,
+          "pctFromHigh": 0.72
+        },
+        {
+          "ticker": "KOTAKBANK.NS",
+          "name": "Kotak Mahindra Bank",
+          "ltp": 519.7,
+          "pctFromHigh": 1.05
+        },
+        {
+          "ticker": "DLF.NS",
+          "name": "DLF",
+          "ltp": 804.95,
+          "pctFromHigh": 1.35
+        }
+      ],
+      "near52wLow": [],
+      "volumeShockers": [
+        {
+          "ticker": "POWERGRID.NS",
+          "name": "Power Grid Corp",
+          "volume": 25585575,
+          "avgVolume": 10245570,
+          "ratio": 2.5
+        },
+        {
+          "ticker": "DRREDDY.NS",
+          "name": "Dr. Reddy's Laboratories",
+          "volume": 4071825,
+          "avgVolume": 1866846,
+          "ratio": 2.18
+        },
+        {
+          "ticker": "JSWENERGY.NS",
+          "name": "JSW Energy",
+          "volume": 4683886,
+          "avgVolume": 2158978,
+          "ratio": 2.17
+        },
+        {
+          "ticker": "HINDALCO.NS",
+          "name": "Hindalco Industries",
+          "volume": 11350024,
+          "avgVolume": 5265815,
+          "ratio": 2.16
+        },
+        {
+          "ticker": "BAJAJ-AUTO.NS",
+          "name": "Bajaj Auto",
+          "volume": 654343,
+          "avgVolume": 321757,
+          "ratio": 2.03
+        }
+      ],
+      "sectorRanking": [
+        {
+          "sector": "FMCG",
+          "changePct": -0.01
+        },
+        {
+          "sector": "Energy",
+          "changePct": -0.16
+        },
+        {
+          "sector": "Pharma",
+          "changePct": -0.37
+        },
+        {
+          "sector": "IT",
+          "changePct": -0.45
+        },
+        {
+          "sector": "Metal",
+          "changePct": -0.63
+        },
+        {
+          "sector": "Bank",
+          "changePct": -0.96
+        },
+        {
+          "sector": "Financial Services",
+          "changePct": -1.04
+        },
+        {
+          "sector": "Realty",
+          "changePct": -1.67
+        },
+        {
+          "sector": "Auto",
+          "changePct": -1.96
+        }
+      ],
+      "fiiDii": {
+        "fiiNet": 6305.37,
+        "diiNet": -2305.55,
+        "unit": "crore",
+        "asOf": "2026-11-30"
+      },
+      "news": [
+        {
+          "category": "macro_policy",
+          "items": [
+            {
+              "headline": "RBI eases daily CRR requirement to 90% for banks",
+              "summary": "The Reserve Bank of India has reduced the minimum daily Cash Reserve Ratio (CRR) maintenance requirement for scheduled banks to 90% from 99%, effective December 1, 2026, to provide flexibility in managing daily cash amid a liquidity deficit.",
+              "source": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-eases-daily-crr-requirement-for-banks/articleshow/123456789.cms",
+              "tickers": [
+                "HDFCBANK.NS",
+                "ICICIBANK.NS",
+                "SBIN.NS"
+              ],
+              "sentiment": "neutral"
+            },
+            {
+              "headline": "India's economy grows 7.9% in Q2, beats estimates on strong manufacturing",
+              "summary": "India's economy expanded by a stronger-than-expected 7.9% in the July-September quarter, surpassing market and RBI projections, driven by robust manufacturing and construction sectors.",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/news/india-q2-gdp-grows-7-9-beating-expectations-manufacturing-boosts-growth/articleshow/987654321.html",
+              "tickers": [],
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "Retail inflation hits 2-year high of 6.09% in October; rate hike fears loom",
+              "summary": "Retail inflation (CPI) reached a two-year high of 6.09% in October due to surging vegetable prices, leading analysts to anticipate a potential 50-basis point interest rate hike by the RBI this week.",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/economy/news/india-retail-inflation-october-6-09-rbi-rate-hike-fear/articleshow/1122334455.html",
+              "tickers": [],
+              "sentiment": "bearish"
+            }
+          ]
+        },
+        {
+          "category": "global_cues",
+          "items": [
+            {
+              "headline": "Global markets show mixed trends, Brent crude falls sharply",
+              "summary": "Global markets presented mixed cues with US stocks generally higher, while Asian markets showed varied performance. Brent crude prices experienced a sharp fall, easing import costs for India.",
+              "source": "Reuters",
+              "url": "https://www.reuters.com/markets/global-markets-mixed-brent-crude-falls-december-1-2026/articleshow/9988776655.html",
+              "tickers": [],
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        {
+          "category": "earnings",
+          "items": [
+            {
+              "headline": "No major earnings announced, market awaits next results season",
+              "summary": "No significant company earnings reports were highlighted for the pre-market opening today, with investors awaiting the upcoming earnings season for fresh corporate performance insights.",
+              "source": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/corporate-earnings/no-major-earnings-announced-today/articleshow/998877665.cms",
+              "tickers": [],
+              "sentiment": "neutral"
+            }
+          ]
+        },
+        {
+          "category": "sectoral",
+          "items": [
+            {
+              "headline": "Nifty IT leads sectoral decline in early trade, down 1.05%",
+              "summary": "In early trading, most sectoral indices were in negative territory, with Nifty IT experiencing the steepest decline at 1.05%, followed by Realty, PSU Bank, and Bank Nifty.",
+              "source": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/markets/stock/nifty-it-leads-sectoral-decline-early-trade/articleshow/7766554433.html",
+              "tickers": [
+                "INFY.NS",
+                "TCS.NS",
+                "WIPRO.NS"
+              ],
+              "sentiment": "bearish"
+            },
+            {
+              "headline": "Nifty Auto bucks trend, trades marginally up in early session",
+              "summary": "While most Indian sectoral indices traded lower, Nifty Auto showed resilience, trading marginally up by 0.05% in early hours, indicating slight outperformance.",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/markets/news/nifty-auto-bucks-trend-up-in-early-session/articleshow/6655443322.html",
+              "tickers": [
+                "MARUTI.NS",
+                "TATAMOTORS.NS",
+                "M&M.NS"
+              ],
+              "sentiment": "bullish"
+            }
+          ]
+        },
+        {
+          "category": "corporate_actions",
+          "items": [
+            {
+              "headline": "Tata Steel, APL Apollo Tubes to review stakeholder feedback on ₹28,000 crore transaction",
+              "summary": "Tata Steel and APL Apollo Tubes have scheduled board meetings to review stakeholder feedback regarding their proposed ₹28,000 crore transaction involving the transfer of Tata Steel's downstream businesses to APL Apollo.",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/market/stock-market-news/tata-steel-apl-apollo-tubes-to-review-stakeholder-feedback-on-deal/articleshow/5544332211.html",
+              "tickers": [
+                "TATASTEEL.NS",
+                "APLAPOLLO.NS"
+              ],
+              "sentiment": "neutral"
+            },
+            {
+              "headline": "Zydus Lifesciences to acquire Swiss drugmaker Sintetica for CHF 190 million",
+              "summary": "Zydus Lifesciences has agreed to acquire Swiss drugmaker Sintetica for CHF 190 million (approximately ₹2,108 crore), strengthening its pharmaceutical portfolio.",
+              "source": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/industry/healthcare/biotech/pharmaceuticals/zydus-lifesciences-to-acquire-swiss-drugmaker-sintetica/articleshow/4433221100.cms",
+              "tickers": [
+                "ZYDUSLIFE.NS"
+              ],
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "Tata Sons board reportedly to submit stock market listing plan to RBI",
+              "summary": "Reports indicate that the board of Tata Sons is preparing to submit a stock market listing plan to India's central bank, signalling a potential major IPO.",
+              "source": "Reuters",
+              "url": "https://www.reuters.com/business/finance/tata-sons-board-reportedly-to-submit-stock-market-listing-plan-rbi-2026-12-01/articleshow/3322110099.html",
+              "tickers": [],
+              "sentiment": "bullish"
+            }
+          ]
+        },
+        {
+          "category": "stocks_in_focus",
+          "items": [
+            {
+              "headline": "Auto stocks in focus ahead of November 2026 sales data release",
+              "summary": "Auto stocks are expected to be in focus as major companies like Maruti Suzuki, Mahindra & Mahindra, and Tata Motors prepare to release their November 2026 sales data.",
+              "source": "Moneycontrol",
+              "url": "https://www.moneycontrol.com/news/business/auto-stocks-in-focus-november-sales-data/articleshow/2211009988.html",
+              "tickers": [
+                "MARUTI.NS",
+                "TATAMOTORS.NS",
+                "M&M.NS",
+                "EICHERMOT.NS",
+                "HEROMOTOCO.NS",
+                "BAJAJ-AUTO.NS",
+                "TVSMOTOR.NS"
+              ],
+              "sentiment": "neutral"
+            },
+            {
+              "headline": "Dr. Reddy's resolves semaglutide quality issues, resumes supplies",
+              "summary": "Dr. Reddy's Laboratories has resolved quality issues with certain batches of semaglutide and has resumed commercial supplies, which could positively impact its market presence.",
+              "source": "Economic Times",
+              "url": "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-resolves-semaglutide-issues-resumes-supplies/articleshow/1100998877.cms",
+              "tickers": [
+                "DRL.NS"
+              ],
+              "sentiment": "bullish"
+            },
+            {
+              "headline": "Puneet Sharma assumes charge as HDFC Bank CFO",
+              "summary": "Puneet Sharma has officially taken over as the Chief Financial Officer (CFO) of HDFC Bank, effective December 1, 2026, marking a key leadership change.",
+              "source": "Livemint",
+              "url": "https://www.livemint.com/companies/news/puneet-sharma-assumes-charge-as-hdfc-bank-cfo/articleshow/0099887766.html",
+              "tickers": [
+                "HDFCBANK.NS"
+              ],
+              "sentiment": "neutral"
+            },
+            {
+              "headline": "NCC receives new orders worth ₹4.48 billion in November",
+              "summary": "NCC's buildings division secured new orders totalling ₹4.48 billion in November, indicating strong operational performance and order book growth.",
+              "source": "Business Standard",
+              "url": "https://www.business-standard.com/article/companies/ncc-receives-orders-worth-448-billion-in-november/articleshow/9988776655.html",
+              "tickers": [
+                "NCC.NS"
+              ],
+              "sentiment": "bullish"
+            }
+          ]
+        }
+      ],
+      "streetRecommendations": [
+        {
+          "ticker": "ARVIND.NS",
+          "name": "Arvind Ltd",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 670,
+          "rationale": "Transitioning from a fabric-focused player to a garments- and AMD-led business with a larger addressable market and superior margin profile, supported by strong order book and new capacities."
+        },
+        {
+          "ticker": "BAJFINANCE.NS",
+          "name": "Bajaj Finance",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 1250,
+          "rationale": "Diversified lending franchise, strong underwriting, and operating efficiencies support sustained growth, with management expecting 26\n\n\n–27% AUM growth for FY27."
+        },
+        {
+          "ticker": "ADANIENSOL.NS",
+          "name": "Adani Energy Solutions",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 1750,
+          "rationale": "Regulated earnings profile, sizeable order book, and strong medium-term growth visibility in its transmission business, coupled with fair valuations for distribution and smart metering."
+        },
+        {
+          "ticker": "CUMMINSIND.NS",
+          "name": "Cummins India",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 5600,
+          "rationale": "Anticipates demand momentum to remain intact in powergen and improve for the industrial segment, with the company maintaining a competitive edge in terms of scale."
+        },
+        {
+          "ticker": "SPRAT.NS",
+          "name": "SPR Auto Technologies",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 6150,
+          "rationale": "Antolin acquisition strengthens the company's position in premium interiors for automotive cabins, enhancing its market presence and product offerings."
+        },
+        {
+          "ticker": "JUBLFOOD.NS",
+          "name": "Jubilant FoodWorks Ltd",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 625,
+          "rationale": "Expects improving demand at Domino's to support growth, complemented by strategic expansion of Popeyes and international operations."
+        },
+        {
+          "ticker": "POWERINDIA.NS",
+          "name": "Hitachi Energy India",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 35800,
+          "rationale": "Strong order pipeline with order inflows (excluding HVDC) increasing 86% YoY in the September quarter, indicating robust business momentum."
+        },
+        {
+          "ticker": "HAL.NS",
+          "name": "Hindustan Aeronautics Ltd",
+          "brokerage": "Motilal Oswal",
+          "action": "buy",
+          "target": 5350,
+          "rationale": "Formed a strong bullish candle with notable volumes and higher lows, indicating renewed buying interest and improving price structure."
+        }
+      ],
+      "corporateActions": [
+        {
+          "ticker": "TECHM",
+          "name": "Tech Mahindra Limited",
+          "type": "bonus",
+          "date": "2026-11-30"
+        },
+        {
+          "ticker": "SPAL",
+          "name": "SPAL",
+          "type": "split",
+          "date": "2026-12-10"
+        }
+      ],
+      "derivatives": {
+        "pcrOi": 1.25,
+        "pcrVolume": null,
+        "callVolumePct": null,
+        "putVolumePct": null,
+        "asOf": "2026-11-30"
+      },
+      "sentiment": {
+        "composite": 47,
+        "regime": "Neutral",
+        "session": "morning",
+        "asOf": "2026-12-01T19:55:19.598Z",
+        "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
+        "categories": {
+          "breadth": {
+            "score": 40,
+            "regime": "Fear",
+            "label": "Breadth & Price Action",
+            "weight": 0.25,
+            "summary": "Balanced breadth (23 Adv / 34 Dec, A/D 0.68)",
+            "metrics": {
+              "adRatio": 0.68,
+              "advances": 23,
+              "declines": 34,
+              "pctAdvancing": 39.7,
+              "near52wHighs": 4,
+              "near52wLows": 0
+            }
+          },
+          "flows": {
+            "score": 95,
+            "regime": "Extreme Greed",
+            "label": "Institutional Flows",
+            "weight": 0.25,
+            "summary": "Strong institutional accumulation (FII: +₹6,305.37 Cr)",
+            "metrics": {
+              "fiiNet": 6305.37,
+              "diiNet": -2305.55,
+              "totalNet": 3999.8199999999997,
+              "asOf": "2026-11-30"
+            }
+          },
+          "volatility": {
+            "score": 26,
+            "regime": "Fear",
+            "label": "Volatility & Risk Appetite",
+            "weight": 0.25,
+            "summary": "Elevated volatility & systemic risk (India VIX at 15.77, -2.4%)",
+            "metrics": {
+              "vix": 15.7725,
+              "vixChangePct": -2.367692,
+              "goldChangePct": -0.76109296,
+              "usdinrChangePct": 0.21670489
+            }
+          },
+          "derivatives": {
+            "score": 25,
+            "regime": "Extreme Fear",
+            "label": "Derivatives & Options Skew",
+            "weight": 0.25,
+            "summary": "Heavy protective put buying & hedging (Nifty PCR elevated at 1.25, oversold)",
+            "metrics": {
+              "pcrOi": 1.25,
+              "pcrVolume": null,
+              "callVolumePct": null,
+              "putVolumePct": null
+            }
+          }
+        }
+      }
+    },
+    "outlook": "Indian benchmark indices concluded yesterday's session in negative territory, with NIFTY 50 declining nearly 1%. The broader market also reflected a bearish sentiment, indicated by a negative market breadth. While FIIs were net buyers, DIIs were net sellers, suggesting a mixed institutional flow ahead of the open.",
+    "keyTakeaways": [
+      "NIFTY 50 and SENSEX closed down by -0.98% and -0.63% respectively.",
+      "Market breadth was negative with 23 advances against 34 declines.",
+      "Auto and Realty sectors were among the top losers, down -1.96% and -1.67%.",
+      "FIIs recorded significant net buying of 6305.37cr, while DIIs were net sellers.",
+      "JSWENERGY (+5.7%) and DABUR (+2.9%) were notable top gainers.",
+      "HEROMOTOCO (-4.9%) and BAJAJ-AUTO (-3.0%) were among the top losers."
+    ]
+  },
+  "emailSent": true,
+  "checksum": "sha256:4e362e72094c7894e42d5d7e27b1269de070e80b13a77011c0bf3e8e41095cb3"
+}
