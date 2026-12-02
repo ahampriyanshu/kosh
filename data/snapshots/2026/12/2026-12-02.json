@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-01T19:55:19.598Z",
+  "asOf": "2026-12-02T03:01:23.158Z",
   "window": "1d",
   "indianIndices": [
     {
@@ -74,32 +74,32 @@
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "ltp": 50944.45,
-      "changePct": 0.23752597
+      "ltp": 50935.33,
+      "changePct": 0.21957785
     },
     {
       "name": "NASDAQ",
       "symbol": "^IXIC",
-      "ltp": 24827.53,
-      "changePct": 1.4229413
+      "ltp": 24800.047,
+      "changePct": 1.3106627
     },
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "ltp": 7409.03,
-      "changePct": 0.87547165
+      "ltp": 7404.2,
+      "changePct": 0.8096991
     },
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "ltp": 60355.85,
-      "changePct": 0.4746096
+      "ltp": 61357.52,
+      "changePct": 1.6596037
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "ltp": 22800.89,
-      "changePct": -0.443355
+      "ltp": 22516.61,
+      "changePct": -1.2468141
     },
     {
       "name": "FTSE 100",
@@ -111,25 +111,25 @@
   "commodities": [
     {
       "name": "Gold",
-      "value": 3637.9,
-      "changePct": -0.76109296
+      "value": 3607.7,
+      "changePct": -0.5513135
     },
     {
       "name": "Silver",
-      "value": 43.495,
-      "changePct": 0.17041868
+      "value": 42.745,
+      "changePct": -1.2201601
     },
     {
       "name": "Crude Oil",
-      "value": 86.33,
-      "changePct": 4.769418
+      "value": 86.54,
+      "changePct": 0.15044236
     }
   ],
   "currencies": [
     {
       "pair": "USD/INR",
       "value": 92.49,
-      "changePct": 0.21670489
+      "changePct": 0
     }
   ],
   "bondYield": {
@@ -717,7 +717,7 @@
     "composite": 47,
     "regime": "Neutral",
     "session": "morning",
-    "asOf": "2026-12-01T19:55:19.598Z",
+    "asOf": "2026-12-02T03:01:23.158Z",
     "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
     "categories": {
       "breadth": {
@@ -757,8 +757,8 @@
         "metrics": {
           "vix": 15.7725,
           "vixChangePct": -2.367692,
-          "goldChangePct": -0.76109296,
-          "usdinrChangePct": 0.21670489
+          "goldChangePct": -0.5513135,
+          "usdinrChangePct": 0
         }
       },
       "derivatives": {

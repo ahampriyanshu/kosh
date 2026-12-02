@@ -3,15 +3,15 @@
   "id": "daily-2026-12-02",
   "type": "daily",
   "dateKey": "2026-12-02",
-  "generatedAt": "2026-12-01T19:55:19.598Z",
+  "generatedAt": "2026-12-02T03:01:23.158Z",
   "sourceData": {
     "tickers": [],
     "priceSnapshot": {},
-    "searchTimestamp": "2026-12-01T19:55:19.598Z"
+    "searchTimestamp": "2026-12-02T03:01:23.158Z"
   },
   "content": {
     "snapshot": {
-      "asOf": "2026-12-01T19:55:19.598Z",
+      "asOf": "2026-12-02T03:01:23.158Z",
       "window": "1d",
       "indianIndices": [
         {
@@ -86,32 +86,32 @@
         {
           "name": "Dow Jones",
           "symbol": "^DJI",
-          "ltp": 50944.45,
-          "changePct": 0.23752597
+          "ltp": 50935.33,
+          "changePct": 0.21957785
         },
         {
           "name": "NASDAQ",
           "symbol": "^IXIC",
-          "ltp": 24827.53,
-          "changePct": 1.4229413
+          "ltp": 24800.047,
+          "changePct": 1.3106627
         },
         {
           "name": "S&P 500",
           "symbol": "^GSPC",
-          "ltp": 7409.03,
-          "changePct": 0.87547165
+          "ltp": 7404.2,
+          "changePct": 0.8096991
         },
         {
           "name": "Nikkei 225",
           "symbol": "^N225",
-          "ltp": 60355.85,
-          "changePct": 0.4746096
+          "ltp": 61357.52,
+          "changePct": 1.6596037
         },
         {
           "name": "Hang Seng",
           "symbol": "^HSI",
-          "ltp": 22800.89,
-          "changePct": -0.443355
+          "ltp": 22516.61,
+          "changePct": -1.2468141
         },
         {
           "name": "FTSE 100",
@@ -123,25 +123,25 @@
       "commodities": [
         {
           "name": "Gold",
-          "value": 3637.9,
-          "changePct": -0.76109296
+          "value": 3607.7,
+          "changePct": -0.5513135
         },
         {
           "name": "Silver",
-          "value": 43.495,
-          "changePct": 0.17041868
+          "value": 42.745,
+          "changePct": -1.2201601
         },
         {
           "name": "Crude Oil",
-          "value": 86.33,
-          "changePct": 4.769418
+          "value": 86.54,
+          "changePct": 0.15044236
         }
       ],
       "currencies": [
         {
           "pair": "USD/INR",
           "value": 92.49,
-          "changePct": 0.21670489
+          "changePct": 0
         }
       ],
       "bondYield": {
@@ -729,7 +729,7 @@
         "composite": 47,
         "regime": "Neutral",
         "session": "morning",
-        "asOf": "2026-12-01T19:55:19.598Z",
+        "asOf": "2026-12-02T03:01:23.158Z",
         "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
         "categories": {
           "breadth": {
@@ -769,8 +769,8 @@
             "metrics": {
               "vix": 15.7725,
               "vixChangePct": -2.367692,
-              "goldChangePct": -0.76109296,
-              "usdinrChangePct": 0.21670489
+              "goldChangePct": -0.5513135,
+              "usdinrChangePct": 0
             }
           },
           "derivatives": {
@@ -789,16 +789,15 @@
         }
       }
     },
-    "outlook": "Indian benchmark indices concluded yesterday's session in negative territory, with NIFTY 50 declining nearly 1%. The broader market also reflected a bearish sentiment, indicated by a negative market breadth. While FIIs were net buyers, DIIs were net sellers, suggesting a mixed institutional flow ahead of the open.",
+    "outlook": "Indian markets are poised for a cautious opening following broad-based selling pressure across major indices. Nifty and Sensex closed lower in the previous session, with auto and realty sectors leading the declines. Traders should closely monitor sectoral movements and institutional flows as the market navigates current volatility.",
     "keyTakeaways": [
-      "NIFTY 50 and SENSEX closed down by -0.98% and -0.63% respectively.",
-      "Market breadth was negative with 23 advances against 34 declines.",
-      "Auto and Realty sectors were among the top losers, down -1.96% and -1.67%.",
-      "FIIs recorded significant net buying of 6305.37cr, while DIIs were net sellers.",
-      "JSWENERGY (+5.7%) and DABUR (+2.9%) were notable top gainers.",
-      "HEROMOTOCO (-4.9%) and BAJAJ-AUTO (-3.0%) were among the top losers."
+      "NIFTY 50 closed down 0.98% at 25893.25 and SENSEX declined 0.63% to 84483.08.",
+      "Market breadth remained negative with 23 advances and 34 declines.",
+      "NIFTY AUTO was the worst-performing sector, plunging 1.96%, followed by NIFTY REALTY down 1.67%.",
+      "JSWENERGY.NS led the top gainers with a 5.7% increase, while HEROMOTOCO.NS dropped 4.9% to lead the losers.",
+      "FII inflows stood at 6305.37cr against DII outflows of 2305.55cr."
     ]
   },
   "emailSent": true,
-  "checksum": "sha256:4e362e72094c7894e42d5d7e27b1269de070e80b13a77011c0bf3e8e41095cb3"
+  "checksum": "sha256:daea20cd4d0f9a083eb312255bf29342c2d35e61a4c3f71b85ce123c74ccd278"
 }
