@@ -3,15 +3,15 @@
   "id": "daily-2026-12-03",
   "type": "daily",
   "dateKey": "2026-12-03",
-  "generatedAt": "2026-12-03T01:04:12.835Z",
+  "generatedAt": "2026-12-03T03:00:38.511Z",
   "sourceData": {
     "tickers": [],
     "priceSnapshot": {},
-    "searchTimestamp": "2026-12-03T01:04:12.835Z"
+    "searchTimestamp": "2026-12-03T03:00:38.511Z"
   },
   "content": {
     "snapshot": {
-      "asOf": "2026-12-03T01:04:12.835Z",
+      "asOf": "2026-12-03T03:00:38.511Z",
       "window": "1d",
       "indianIndices": [
         {
@@ -104,14 +104,14 @@
         {
           "name": "Nikkei 225",
           "symbol": "^N225",
-          "ltp": 60953.13,
-          "changePct": 0.52839535
+          "ltp": 61468.49,
+          "changePct": 1.3783938
         },
         {
           "name": "Hang Seng",
           "symbol": "^HSI",
-          "ltp": 22663.35,
-          "changePct": -0.6032265
+          "ltp": 22513.37,
+          "changePct": -0.6617681
         },
         {
           "name": "FTSE 100",
@@ -123,18 +123,18 @@
       "commodities": [
         {
           "name": "Gold",
-          "value": 3670.3,
-          "changePct": -0.25003263
+          "value": 3697.6,
+          "changePct": 0.4919173
         },
         {
           "name": "Silver",
-          "value": 44.455,
-          "changePct": -0.60368174
+          "value": 46.02,
+          "changePct": 2.8948298
         },
         {
           "name": "Crude Oil",
-          "value": 87.19,
-          "changePct": 0.22991675
+          "value": 86.85,
+          "changePct": -0.16093734
         }
       ],
       "currencies": [
@@ -427,7 +427,7 @@
         "composite": 31,
         "regime": "Fear",
         "session": "morning",
-        "asOf": "2026-12-03T01:04:12.835Z",
+        "asOf": "2026-12-03T03:00:38.511Z",
         "summary": "Defensive positioning dominates: institutional outflows and breadth deterioration counsel strict capital discipline.",
         "categories": {
           "breadth": {
@@ -467,7 +467,7 @@
             "metrics": {
               "vix": 16.095,
               "vixChangePct": 2.0446935,
-              "goldChangePct": -0.25003263,
+              "goldChangePct": 0.4919173,
               "usdinrChangePct": 0
             }
           },
@@ -486,15 +486,15 @@
         }
       }
     },
-    "outlook": "Indian indices are set for a weak opening following a broad-based correction in the previous session. Nifty closed lower at 25,670 with a negative market breadth of 9 advancers to 49 decliners. IT and FMCG stocks faced heavy selling pressure, while Auto and Pharma managed marginal gains.",
+    "outlook": "Indian indices are poised for a weak opening following a broad-based sell-off in the previous session, where both the Nifty 50 and Sensex declined over 0.8% and 1%, respectively. Market breadth remains heavily skewed toward decliners, reflecting cautious sentiment across major sectors led by IT and FMCG. However, defensive pockets like Auto and Pharma managed slight gains, offering some resilience ahead of the bell.",
     "keyTakeaways": [
-      "NIFTY 50 declined 0.86% to close at 25,670 and SENSEX fell 1.01% to 83,630.69.",
-      "Market breadth is heavily skewed towards decliners with 9 advances against 49 declines.",
-      "NIFTY IT was the worst-performing sector, plunging 2.24%, followed by NIFTY FMCG down 1.45%.",
-      "NIFTY AUTO and NIFTY PHARMA showed resilience, finishing slightly in the green up 0.08% and 0.03% respectively.",
-      "Top gainers included DIVISLAB.NS (+2.6%) and ADANIPORTS.NS (+1.9%), while TCS.NS (-3.9%) and BPCL.NS (-3.8%) led the losses."
+      "Nifty 50 closed down 0.86% at 25670 and Sensex fell 1.01% to 83630.69.",
+      "Market breadth is weak with 9 advances against 49 declines.",
+      "Top losers included IT majors TCS (-3.9%) and HCLTECH (-2.7%), alongside BPCL (-3.8%).",
+      "Top gainers featured DIVISLAB.NS (+2.6%), ADANIPORTS.NS (+1.9%), and HINDALCO.NS (+1.2%).",
+      "Sectoral performance was mostly negative, though Nifty Auto (+0.08%) and Nifty Pharma (+0.03%) ended slightly positive."
     ]
   },
   "emailSent": true,
-  "checksum": "sha256:f2cb0da35254c46da71d4a5378db3f9d1ca4805d5fadad9efba0e7055dd572ec"
+  "checksum": "sha256:de339e00fcacd90244bc4903a870a48bc2b59dc13f1a59b89f9f56b19e9af665"
 }
