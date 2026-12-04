@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04T03:00:40.144Z",
+  "asOf": "2026-12-04T03:35:11.450Z",
   "window": "1d",
   "indianIndices": [
     {
@@ -98,8 +98,8 @@
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "ltp": 22449.7,
-      "changePct": -0.38564932
+      "ltp": 22384.39,
+      "changePct": -0.6754437
     },
     {
       "name": "FTSE 100",
@@ -111,25 +111,25 @@
   "commodities": [
     {
       "name": "Gold",
-      "value": 3732.1,
-      "changePct": -1.028927
+      "value": 3720.7,
+      "changePct": -1.3312459
     },
     {
       "name": "Silver",
-      "value": 45.075,
-      "changePct": -2.8199959
+      "value": 44.75,
+      "changePct": -3.5206852
     },
     {
       "name": "Crude Oil",
-      "value": 83.82,
-      "changePct": -0.6401149
+      "value": 83.76,
+      "changePct": -0.7113201
     }
   ],
   "currencies": [
     {
       "pair": "USD/INR",
-      "value": 92.874,
-      "changePct": 0
+      "value": 92.9375,
+      "changePct": 0.06837161
     }
   ],
   "bondYield": null,
@@ -441,7 +441,7 @@
     "composite": 51,
     "regime": "Neutral",
     "session": "morning",
-    "asOf": "2026-12-04T03:00:40.144Z",
+    "asOf": "2026-12-04T03:35:11.450Z",
     "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
     "categories": {
       "breadth": {
@@ -481,8 +481,8 @@
         "metrics": {
           "vix": 15.3125,
           "vixChangePct": -4.8617544,
-          "goldChangePct": -1.028927,
-          "usdinrChangePct": 0
+          "goldChangePct": -1.3312459,
+          "usdinrChangePct": 0.06837161
         }
       },
       "derivatives": {

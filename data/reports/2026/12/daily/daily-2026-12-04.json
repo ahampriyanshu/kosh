@@ -3,15 +3,15 @@
   "id": "daily-2026-12-04",
   "type": "daily",
   "dateKey": "2026-12-04",
-  "generatedAt": "2026-12-04T03:00:40.144Z",
+  "generatedAt": "2026-12-04T03:35:11.450Z",
   "sourceData": {
     "tickers": [],
     "priceSnapshot": {},
-    "searchTimestamp": "2026-12-04T03:00:40.144Z"
+    "searchTimestamp": "2026-12-04T03:35:11.450Z"
   },
   "content": {
     "snapshot": {
-      "asOf": "2026-12-04T03:00:40.144Z",
+      "asOf": "2026-12-04T03:35:11.450Z",
       "window": "1d",
       "indianIndices": [
         {
@@ -110,8 +110,8 @@
         {
           "name": "Hang Seng",
           "symbol": "^HSI",
-          "ltp": 22449.7,
-          "changePct": -0.38564932
+          "ltp": 22384.39,
+          "changePct": -0.6754437
         },
         {
           "name": "FTSE 100",
@@ -123,25 +123,25 @@
       "commodities": [
         {
           "name": "Gold",
-          "value": 3732.1,
-          "changePct": -1.028927
+          "value": 3720.7,
+          "changePct": -1.3312459
         },
         {
           "name": "Silver",
-          "value": 45.075,
-          "changePct": -2.8199959
+          "value": 44.75,
+          "changePct": -3.5206852
         },
         {
           "name": "Crude Oil",
-          "value": 83.82,
-          "changePct": -0.6401149
+          "value": 83.76,
+          "changePct": -0.7113201
         }
       ],
       "currencies": [
         {
           "pair": "USD/INR",
-          "value": 92.874,
-          "changePct": 0
+          "value": 92.9375,
+          "changePct": 0.06837161
         }
       ],
       "bondYield": null,
@@ -453,7 +453,7 @@
         "composite": 51,
         "regime": "Neutral",
         "session": "morning",
-        "asOf": "2026-12-04T03:00:40.144Z",
+        "asOf": "2026-12-04T03:35:11.450Z",
         "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
         "categories": {
           "breadth": {
@@ -493,8 +493,8 @@
             "metrics": {
               "vix": 15.3125,
               "vixChangePct": -4.8617544,
-              "goldChangePct": -1.028927,
-              "usdinrChangePct": 0
+              "goldChangePct": -1.3312459,
+              "usdinrChangePct": 0.06837161
             }
           },
           "derivatives": {
@@ -512,15 +512,16 @@
         }
       }
     },
-    "outlook": "Indian indices are poised for a cautious opening following minor overnight declines across benchmark indices like Nifty 50 and Sensex. Market breadth remains slightly negative with 28 advances and 30 declines, while sectoral performance is mixed. Defensive sectors such as Pharma and Energy are outperforming, whereas Bank and IT indices are dragging the broader sentiment down.",
+    "outlook": "Indian indices are set to open on a cautious note following a modest decline in major benchmarks like the NIFTY 50 at 25648.5 and SENSEX at 83367.37. Market breadth is slightly negative with 28 advances and 30 declines, while sector performance is mixed with Pharma and Energy leading gains. Traders should monitor sectoral rotation and key index levels as the market prepares for the opening bell.",
     "keyTakeaways": [
-      "Nifty 50 closed marginally lower at 25648.5 down 0.08 percent while Sensex dipped 0.31 percent.",
-      "Market breadth is balanced to negative with 28 advances against 30 declines.",
-      "Pharma was the top performing sector led by strong gains in APOLLOHOSP.NS and DRREDDY.NS.",
-      "Banking and financial counters faced pressure with Nifty Bank dropping 0.80 percent.",
+      "NIFTY 50 closed down 0.08 percent at 25648.5 and SENSEX dipped 0.31 percent to 83367.37.",
+      "Market breadth remains slightly negative with 28 advancing and 30 declining issues.",
+      "NIFTY PHARMA outperformed major sectors, gaining 0.94 percent, followed by NIFTY ENERGY up 0.33 percent.",
+      "NIFTY BANK experienced the steepest sectoral drop, declining by 0.80 percent.",
+      "Top gainers were led by healthcare stocks including APOLLOHOSP.NS up 3.0 percent and DRREDDY.NS up 2.9 percent.",
       "Top losers included GRASIM.NS down 2.4 percent and HDFCLIFE.NS down 1.9 percent."
     ]
   },
   "emailSent": true,
-  "checksum": "sha256:d67241f371ad4d06f72a0bf410c2aa6fd11426d70b938641f144ce0f1173815f"
+  "checksum": "sha256:b44423825b2ae3235fc3d72d7eaceb6d42aea71fff6ec95e61d435e139d7ea3a"
 }
