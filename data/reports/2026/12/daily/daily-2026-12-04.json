@@ -1,0 +1,526 @@
+{
+  "schemaVersion": 1,
+  "id": "daily-2026-12-04",
+  "type": "daily",
+  "dateKey": "2026-12-04",
+  "generatedAt": "2026-12-04T03:00:40.144Z",
+  "sourceData": {
+    "tickers": [],
+    "priceSnapshot": {},
+    "searchTimestamp": "2026-12-04T03:00:40.144Z"
+  },
+  "content": {
+    "snapshot": {
+      "asOf": "2026-12-04T03:00:40.144Z",
+      "window": "1d",
+      "indianIndices": [
+        {
+          "name": "NIFTY 50",
+          "symbol": "^NSEI",
+          "ltp": 25648.5,
+          "changePct": -0.08375536
+        },
+        {
+          "name": "SENSEX",
+          "symbol": "^BSESN",
+          "ltp": 83367.37,
+          "changePct": -0.31486088
+        },
+        {
+          "name": "NIFTY BANK",
+          "symbol": "^NSEBANK",
+          "ltp": 63275.7,
+          "changePct": -0.7993214
+        },
+        {
+          "name": "NIFTY IT",
+          "symbol": "^CNXIT",
+          "ltp": 32296.95,
+          "changePct": -0.7690382
+        },
+        {
+          "name": "NIFTY PHARMA",
+          "symbol": "^CNXPHARMA",
+          "ltp": 29890.8,
+          "changePct": 0.9394689
+        },
+        {
+          "name": "NIFTY AUTO",
+          "symbol": "^CNXAUTO",
+          "ltp": 28128.9,
+          "changePct": -0.2500053
+        },
+        {
+          "name": "NIFTY FMCG",
+          "symbol": "^CNXFMCG",
+          "ltp": 48801.15,
+          "changePct": -0.21571709
+        },
+        {
+          "name": "NIFTY METAL",
+          "symbol": "^CNXMETAL",
+          "ltp": 11823.8,
+          "changePct": -0.61152184
+        },
+        {
+          "name": "NIFTY ENERGY",
+          "symbol": "^CNXENERGY",
+          "ltp": 37256.95,
+          "changePct": 0.32934412
+        },
+        {
+          "name": "NIFTY REALTY",
+          "symbol": "^CNXREALTY",
+          "ltp": 953.85,
+          "changePct": -0.5058972
+        },
+        {
+          "name": "NIFTY FIN SERVICE",
+          "symbol": "^CNXFIN",
+          "ltp": 30462.95,
+          "changePct": -0.100187846
+        }
+      ],
+      "giftNifty": null,
+      "globalIndices": [
+        {
+          "name": "Dow Jones",
+          "symbol": "^DJI",
+          "ltp": 51156.87,
+          "changePct": -0.19597049
+        },
+        {
+          "name": "NASDAQ",
+          "symbol": "^IXIC",
+          "ltp": 24773.02,
+          "changePct": 0.34026396
+        },
+        {
+          "name": "S&P 500",
+          "symbol": "^GSPC",
+          "ltp": 7405.98,
+          "changePct": 0.06377583
+        },
+        {
+          "name": "Nikkei 225",
+          "symbol": "^N225",
+          "ltp": 61257.45,
+          "changePct": -0.5720659
+        },
+        {
+          "name": "Hang Seng",
+          "symbol": "^HSI",
+          "ltp": 22449.7,
+          "changePct": -0.38564932
+        },
+        {
+          "name": "FTSE 100",
+          "symbol": "^FTSE",
+          "ltp": 10926.52,
+          "changePct": 0.02215214
+        }
+      ],
+      "commodities": [
+        {
+          "name": "Gold",
+          "value": 3732.1,
+          "changePct": -1.028927
+        },
+        {
+          "name": "Silver",
+          "value": 45.075,
+          "changePct": -2.8199959
+        },
+        {
+          "name": "Crude Oil",
+          "value": 83.82,
+          "changePct": -0.6401149
+        }
+      ],
+      "currencies": [
+        {
+          "pair": "USD/INR",
+          "value": 92.874,
+          "changePct": 0
+        }
+      ],
+      "bondYield": null,
+      "vix": {
+        "value": 15.3125,
+        "changePct": -4.8617544
+      },
+      "breadth": {
+        "advances": 28,
+        "declines": 30,
+        "unchanged": 0,
+        "adRatio": 0.93
+      },
+      "topGainers": [
+        {
+          "ticker": "APOLLOHOSP.NS",
+          "name": "Apollo Hospitals",
+          "ltp": 9384,
+          "changePct": 3.030303
+        },
+        {
+          "ticker": "DRREDDY.NS",
+          "name": "Dr. Reddy's Laboratories",
+          "ltp": 1405,
+          "changePct": 2.870109
+        },
+        {
+          "ticker": "CIPLA.NS",
+          "name": "Cipla",
+          "ltp": 1464,
+          "changePct": 2.1490407
+        },
+        {
+          "ticker": "DIVISLAB.NS",
+          "name": "Divi's Laboratories",
+          "ltp": 12681,
+          "changePct": 1.8554217
+        },
+        {
+          "ticker": "TATACONSUM.NS",
+          "name": "Tata Consumer Products",
+          "ltp": 1125.8,
+          "changePct": 1.2410115
+        },
+        {
+          "ticker": "ONGC.NS",
+          "name": "Oil & Natural Gas Corp",
+          "ltp": 223.44,
+          "changePct": 1.1040735
+        },
+        {
+          "ticker": "ADANIPORTS.NS",
+          "name": "Adani Ports & SEZ",
+          "ltp": 1921.9,
+          "changePct": 0.9401273
+        },
+        {
+          "ticker": "EICHERMOT.NS",
+          "name": "Eicher Motors",
+          "ltp": 8172,
+          "changePct": 0.8888889
+        },
+        {
+          "ticker": "HAVELLS.NS",
+          "name": "Havells India",
+          "ltp": 1126,
+          "changePct": 0.8057296
+        },
+        {
+          "ticker": "HINDUNILVR.NS",
+          "name": "Hindustan Unilever",
+          "ltp": 2167.4,
+          "changePct": 0.795231
+        }
+      ],
+      "topLosers": [
+        {
+          "ticker": "GRASIM.NS",
+          "name": "Grasim Industries",
+          "ltp": 3037.8,
+          "changePct": -2.3843172
+        },
+        {
+          "ticker": "HDFCLIFE.NS",
+          "name": "HDFC Life Insurance",
+          "ltp": 574.4,
+          "changePct": -1.887435
+        },
+        {
+          "ticker": "SBIN.NS",
+          "name": "State Bank of India",
+          "ltp": 1116,
+          "changePct": -1.5438906
+        },
+        {
+          "ticker": "ITC.NS",
+          "name": "ITC",
+          "ltp": 299,
+          "changePct": -1.4827018
+        },
+        {
+          "ticker": "ULTRACEMCO.NS",
+          "name": "UltraTech Cement",
+          "ltp": 12223,
+          "changePct": -1.4274194
+        },
+        {
+          "ticker": "WIPRO.NS",
+          "name": "Wipro",
+          "ltp": 190.55,
+          "changePct": -1.2796608
+        },
+        {
+          "ticker": "BAJAJ-AUTO.NS",
+          "name": "Bajaj Auto",
+          "ltp": 10170,
+          "changePct": -1.1949869
+        },
+        {
+          "ticker": "HCLTECH.NS",
+          "name": "HCL Technologies",
+          "ltp": 1378.5,
+          "changePct": -1.1827956
+        },
+        {
+          "ticker": "TECHM.NS",
+          "name": "Tech Mahindra",
+          "ltp": 896,
+          "changePct": -1.1583011
+        },
+        {
+          "ticker": "DABUR.NS",
+          "name": "Dabur India",
+          "ltp": 406.5,
+          "changePct": -1.0948905
+        }
+      ],
+      "mostActive": [
+        {
+          "ticker": "RELIANCE.NS",
+          "name": "Reliance Industries",
+          "ltp": 1335.7,
+          "changePct": -0.99325657,
+          "volume": 25822957
+        },
+        {
+          "ticker": "ICICIBANK.NS",
+          "name": "ICICI Bank",
+          "ltp": 1643,
+          "changePct": -0.42424244,
+          "volume": 14525197
+        },
+        {
+          "ticker": "HDFCBANK.NS",
+          "name": "HDFC Bank",
+          "ltp": 862,
+          "changePct": 0.44863665,
+          "volume": 25078288
+        },
+        {
+          "ticker": "BHARTIARTL.NS",
+          "name": "Bharti Airtel",
+          "ltp": 2053.9,
+          "changePct": 0.19023915,
+          "volume": 8363959
+        },
+        {
+          "ticker": "BAJFINANCE.NS",
+          "name": "Bajaj Finance",
+          "ltp": 1091.1,
+          "changePct": 0.5807454,
+          "volume": 9994799
+        },
+        {
+          "ticker": "DIVISLAB.NS",
+          "name": "Divi's Laboratories",
+          "ltp": 12681,
+          "changePct": 1.8554217,
+          "volume": 819001
+        },
+        {
+          "ticker": "SBIN.NS",
+          "name": "State Bank of India",
+          "ltp": 1116,
+          "changePct": -1.5438906,
+          "volume": 9188960
+        },
+        {
+          "ticker": "INFY.NS",
+          "name": "Infosys",
+          "ltp": 1151.8,
+          "changePct": -0.36331758,
+          "volume": 7181683
+        },
+        {
+          "ticker": "AXISBANK.NS",
+          "name": "Axis Bank",
+          "ltp": 1407.5,
+          "changePct": -0.09228058,
+          "volume": 5494450
+        },
+        {
+          "ticker": "CIPLA.NS",
+          "name": "Cipla",
+          "ltp": 1464,
+          "changePct": 2.1490407,
+          "volume": 4544525
+        }
+      ],
+      "near52wHigh": [
+        {
+          "ticker": "DIVISLAB.NS",
+          "name": "Divi's Laboratories",
+          "ltp": 12681,
+          "pctFromHigh": 0
+        },
+        {
+          "ticker": "APOLLOHOSP.NS",
+          "name": "Apollo Hospitals",
+          "ltp": 9384,
+          "pctFromHigh": 0.28
+        },
+        {
+          "ticker": "DRREDDY.NS",
+          "name": "Dr. Reddy's Laboratories",
+          "ltp": 1405,
+          "pctFromHigh": 0.7
+        },
+        {
+          "ticker": "GAIL.NS",
+          "name": "GAIL India",
+          "ltp": 189.96,
+          "pctFromHigh": 1.22
+        },
+        {
+          "ticker": "KOTAKBANK.NS",
+          "name": "Kotak Mahindra Bank",
+          "ltp": 517.35,
+          "pctFromHigh": 1.49
+        },
+        {
+          "ticker": "DLF.NS",
+          "name": "DLF",
+          "ltp": 801.05,
+          "pctFromHigh": 1.83
+        }
+      ],
+      "near52wLow": [],
+      "volumeShockers": [
+        {
+          "ticker": "CIPLA.NS",
+          "name": "Cipla",
+          "volume": 4544525,
+          "avgVolume": 1283062,
+          "ratio": 3.54
+        },
+        {
+          "ticker": "INDUSINDBK.NS",
+          "name": "IndusInd Bank",
+          "volume": 6111778,
+          "avgVolume": 2922450,
+          "ratio": 2.09
+        }
+      ],
+      "sectorRanking": [
+        {
+          "sector": "Pharma",
+          "changePct": 0.94
+        },
+        {
+          "sector": "Energy",
+          "changePct": 0.33
+        },
+        {
+          "sector": "Financial Services",
+          "changePct": -0.1
+        },
+        {
+          "sector": "FMCG",
+          "changePct": -0.22
+        },
+        {
+          "sector": "Auto",
+          "changePct": -0.25
+        },
+        {
+          "sector": "Realty",
+          "changePct": -0.51
+        },
+        {
+          "sector": "Metal",
+          "changePct": -0.61
+        },
+        {
+          "sector": "IT",
+          "changePct": -0.77
+        },
+        {
+          "sector": "Bank",
+          "changePct": -0.8
+        }
+      ],
+      "fiiDii": null,
+      "news": [],
+      "streetRecommendations": [],
+      "corporateActions": [],
+      "derivatives": null,
+      "sentiment": {
+        "composite": 51,
+        "regime": "Neutral",
+        "session": "morning",
+        "asOf": "2026-12-04T03:00:40.144Z",
+        "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
+        "categories": {
+          "breadth": {
+            "score": 54,
+            "regime": "Neutral",
+            "label": "Breadth & Price Action",
+            "weight": 0.34,
+            "summary": "Balanced breadth (28 Adv / 30 Dec, A/D 0.93)",
+            "metrics": {
+              "adRatio": 0.93,
+              "advances": 28,
+              "declines": 30,
+              "pctAdvancing": 48.3,
+              "near52wHighs": 6,
+              "near52wLows": 0
+            }
+          },
+          "flows": {
+            "score": 50,
+            "regime": "Neutral",
+            "label": "Institutional Flows",
+            "weight": 0.33,
+            "summary": "Neutral institutional flow (FII: +0 Cr, DII: +0 Cr)",
+            "metrics": {
+              "fiiNet": 0,
+              "diiNet": 0,
+              "totalNet": 0,
+              "asOf": null
+            }
+          },
+          "volatility": {
+            "score": 48,
+            "regime": "Neutral",
+            "label": "Volatility & Risk Appetite",
+            "weight": 0.33,
+            "summary": "Normal market volatility (India VIX at 15.31)",
+            "metrics": {
+              "vix": 15.3125,
+              "vixChangePct": -4.8617544,
+              "goldChangePct": -1.028927,
+              "usdinrChangePct": 0
+            }
+          },
+          "derivatives": {
+            "score": 50,
+            "regime": "Neutral",
+            "label": "Derivatives & Options Skew",
+            "weight": 0,
+            "summary": "Derivatives Open Interest data pending / neutral baseline (PCR ~ 1.00)",
+            "metrics": {
+              "pcrOi": null,
+              "pcrVolume": null,
+              "available": "pending"
+            }
+          }
+        }
+      }
+    },
+    "outlook": "Indian indices are poised for a cautious opening following minor overnight declines across benchmark indices like Nifty 50 and Sensex. Market breadth remains slightly negative with 28 advances and 30 declines, while sectoral performance is mixed. Defensive sectors such as Pharma and Energy are outperforming, whereas Bank and IT indices are dragging the broader sentiment down.",
+    "keyTakeaways": [
+      "Nifty 50 closed marginally lower at 25648.5 down 0.08 percent while Sensex dipped 0.31 percent.",
+      "Market breadth is balanced to negative with 28 advances against 30 declines.",
+      "Pharma was the top performing sector led by strong gains in APOLLOHOSP.NS and DRREDDY.NS.",
+      "Banking and financial counters faced pressure with Nifty Bank dropping 0.80 percent.",
+      "Top losers included GRASIM.NS down 2.4 percent and HDFCLIFE.NS down 1.9 percent."
+    ]
+  },
+  "emailSent": true,
+  "checksum": "sha256:d67241f371ad4d06f72a0bf410c2aa6fd11426d70b938641f144ce0f1173815f"
+}
