@@ -893,7 +893,16 @@
     "quantScore": 85,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +8.6%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-06",
+    "closePrice": 919.3499755859375,
+    "returnPct": -8.34,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The momentum breakout failed rapidly as heavy distribution erased early gains, driving the stock straight through the invalidation stop to a settlement close of ₹919.35. A severe breakdown in technical support combined with fading institutional accumulation caused the price to plummet well below the 40-point risk buffer.",
+      "howToAvoid": "Implement a mandatory ATR-based trailing stop-loss combined with a time-based exit rule that automatically liquidates positions if momentum fails to materialize within 3 sessions. Additionally, require a volume-weighted average price (VWAP) confirmation filter to avoid entering breakout setups during hidden institutional distribution phases.",
+      "analyzedAt": "2026-12-05T23:22:46.421Z"
+    }
   },
   {
     "id": "st-2026-11-22-apollohosp",
