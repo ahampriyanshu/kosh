@@ -936,7 +936,16 @@
     "quantScore": 85,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +8.6%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-07",
+    "closePrice": 919.3499755859375,
+    "returnPct": -8.34,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The trade failed due to a severe breakdown below the invalidation stop, driven by aggressive distribution that completely neutralized the initial volume surge. Instead of following through on the 52-week breakout, the stock suffered a sharp downside reversal of 8.34% as selling pressure overwhelmed support levels.",
+      "howToAvoid": "Implement a stricter volume-weighted average price (VWAP) confirmation filter and tighten the time-based stop-loss if the stock fails to make a higher high within the first three sessions. Additionally, require a broader banking sector relative strength index confirmation to avoid false momentum breakouts.",
+      "analyzedAt": "2026-12-06T23:31:25.544Z"
+    }
   },
   {
     "id": "st-2026-11-23-apollohosp",
