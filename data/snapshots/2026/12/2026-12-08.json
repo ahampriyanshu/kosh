@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-07T23:49:09.276Z",
+  "asOf": "2026-12-08T03:00:46.763Z",
   "window": "1d",
   "indianIndices": [
     {
@@ -70,9 +70,68 @@
     }
   ],
   "giftNifty": null,
-  "globalIndices": [],
-  "commodities": [],
-  "currencies": [],
+  "globalIndices": [
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "ltp": 50420.61,
+      "changePct": -0.6701623
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": "^IXIC",
+      "ltp": 23826.035,
+      "changePct": -1.4914931
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "ltp": 7222.54,
+      "changePct": -1.0213659
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "ltp": 59357.21,
+      "changePct": -0.44638282
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "ltp": 22445.77,
+      "changePct": 0.42014375
+    },
+    {
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "ltp": 10976.93,
+      "changePct": 0.0061033713
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Gold",
+      "value": 3799,
+      "changePct": 0.37518364
+    },
+    {
+      "name": "Silver",
+      "value": 45.76,
+      "changePct": 1.5489726
+    },
+    {
+      "name": "Crude Oil",
+      "value": 81.04,
+      "changePct": -0.67409664
+    }
+  ],
+  "currencies": [
+    {
+      "pair": "USD/INR",
+      "value": 92.71,
+      "changePct": -0.0053899083
+    }
+  ],
   "bondYield": null,
   "vix": {
     "value": 15.06,
@@ -400,8 +459,8 @@
   "sentiment": {
     "composite": 66,
     "regime": "Greed",
-    "session": "closing",
-    "asOf": "2026-12-07T23:49:09.276Z",
+    "session": "morning",
+    "asOf": "2026-12-08T03:00:46.763Z",
     "summary": "Risk-on expansion: broad cash participation and healthy institutional accumulation support trend continuation.",
     "categories": {
       "breadth": {
@@ -441,8 +500,8 @@
         "metrics": {
           "vix": 15.06,
           "vixChangePct": 0,
-          "goldChangePct": 0,
-          "usdinrChangePct": 0
+          "goldChangePct": 0.37518364,
+          "usdinrChangePct": -0.0053899083
         }
       },
       "derivatives": {
