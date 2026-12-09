@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08T21:56:36.829Z",
+  "asOf": "2026-12-09T03:00:49.262Z",
   "window": "1d",
   "indianIndices": [
     {
@@ -70,9 +70,68 @@
     }
   ],
   "giftNifty": null,
-  "globalIndices": [],
-  "commodities": [],
-  "currencies": [],
+  "globalIndices": [
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "ltp": 50738.8,
+      "changePct": 0.6310741
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": "^IXIC",
+      "ltp": 24026.105,
+      "changePct": 0.839713
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "ltp": 7257.08,
+      "changePct": 0.47822565
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "ltp": 59438.66,
+      "changePct": -0.9559169
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "ltp": 22367.31,
+      "changePct": -0.82235134
+    },
+    {
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "ltp": 10951.74,
+      "changePct": -0.2294763
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Gold",
+      "value": 3768.1,
+      "changePct": -0.7637407
+    },
+    {
+      "name": "Silver",
+      "value": 44.82,
+      "changePct": -1.1730497
+    },
+    {
+      "name": "Crude Oil",
+      "value": 82.04,
+      "changePct": -0.30380362
+    }
+  ],
+  "currencies": [
+    {
+      "pair": "USD/INR",
+      "value": 92.525,
+      "changePct": 0
+    }
+  ],
   "bondYield": null,
   "vix": {
     "value": 14.4325,
@@ -414,8 +473,8 @@
   "sentiment": {
     "composite": 58,
     "regime": "Greed",
-    "session": "closing",
-    "asOf": "2026-12-08T21:56:36.829Z",
+    "session": "morning",
+    "asOf": "2026-12-09T03:00:49.262Z",
     "summary": "Risk-on expansion: broad cash participation and healthy institutional accumulation support trend continuation.",
     "categories": {
       "breadth": {
@@ -455,7 +514,7 @@
         "metrics": {
           "vix": 14.4325,
           "vixChangePct": -4.1666703,
-          "goldChangePct": 0,
+          "goldChangePct": -0.7637407,
           "usdinrChangePct": 0
         }
       },
