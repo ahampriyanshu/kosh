@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10T00:54:12.051Z",
+  "asOf": "2026-12-10T03:00:44.700Z",
   "window": "1d",
   "indianIndices": [
     {
@@ -70,9 +70,68 @@
     }
   ],
   "giftNifty": null,
-  "globalIndices": [],
-  "commodities": [],
-  "currencies": [],
+  "globalIndices": [
+    {
+      "name": "Dow Jones",
+      "symbol": "^DJI",
+      "ltp": 50735.17,
+      "changePct": -0.0071521327
+    },
+    {
+      "name": "NASDAQ",
+      "symbol": "^IXIC",
+      "ltp": 24063.383,
+      "changePct": 0.1551535
+    },
+    {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "ltp": 7258.07,
+      "changePct": 0.013638351
+    },
+    {
+      "name": "Nikkei 225",
+      "symbol": "^N225",
+      "ltp": 59636.77,
+      "changePct": 0.47473896
+    },
+    {
+      "name": "Hang Seng",
+      "symbol": "^HSI",
+      "ltp": 22454.94,
+      "changePct": 0.051909726
+    },
+    {
+      "name": "FTSE 100",
+      "symbol": "^FTSE",
+      "ltp": 10978.17,
+      "changePct": 0.24132866
+    }
+  ],
+  "commodities": [
+    {
+      "name": "Gold",
+      "value": 3795.1,
+      "changePct": -0.17623103
+    },
+    {
+      "name": "Silver",
+      "value": 45.44,
+      "changePct": -0.98492044
+    },
+    {
+      "name": "Crude Oil",
+      "value": 81.63,
+      "changePct": -0.46336406
+    }
+  ],
+  "currencies": [
+    {
+      "pair": "USD/INR",
+      "value": 92.427,
+      "changePct": 0
+    }
+  ],
   "bondYield": null,
   "vix": {
     "value": 14.4325,
@@ -387,8 +446,8 @@
   "sentiment": {
     "composite": 42,
     "regime": "Fear",
-    "session": "closing",
-    "asOf": "2026-12-10T00:54:12.051Z",
+    "session": "morning",
+    "asOf": "2026-12-10T03:00:44.700Z",
     "summary": "Defensive positioning dominates: institutional outflows and breadth deterioration counsel strict capital discipline.",
     "categories": {
       "breadth": {
@@ -428,7 +487,7 @@
         "metrics": {
           "vix": 14.4325,
           "vixChangePct": 0,
-          "goldChangePct": 0,
+          "goldChangePct": -0.17623103,
           "usdinrChangePct": 0
         }
       },
