@@ -971,7 +971,16 @@
     "quantScore": 82,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +5.3%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-10",
+    "closePrice": 9342,
+    "returnPct": 1.54,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The high-momentum breakout failed to reach its target due to rapid exhaustion in relative volume following the entry date, combined with broader healthcare sector rotation that capped upside momentum at ₹9,415. Consequently, the trade stagnated near entry levels and closed at ₹9,342, delivering a muted +1.54% return that fell well short of the quantitative objective.",
+      "howToAvoid": "Implement a mandatory time-based stop-loss rule that forces an exit if the asset fails to achieve at least 30% of the distance to the target within the first five trading sessions. Additionally, require a volume persistence filter confirming sustained institutional accumulation for at least three consecutive days post-breakout.",
+      "analyzedAt": "2026-12-10T07:02:31.549Z"
+    }
   },
   {
     "id": "st-2026-11-29-vedl",
