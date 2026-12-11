@@ -1,6 +1,14 @@
 {
   "reports": [
     {
+      "id": "daily-2026-12-11",
+      "type": "daily",
+      "dateKey": "2026-12-11",
+      "date": "2026-12-11",
+      "path": "reports/2026/12/daily/daily-2026-12-11.json",
+      "checksum": "sha256:84632f0baec5de9aa463ee6adf89270ed46d6f74899d8a9e9c51ba917e42d50f"
+    },
+    {
       "id": "daily-2026-12-10",
       "type": "daily",
       "dateKey": "2026-12-10",
@@ -1402,7 +1410,7 @@
     }
   ],
   "latest": {
-    "daily": "daily-2026-12-10",
+    "daily": "daily-2026-12-11",
     "weekly": "weekly-2026-W50",
     "recap": "recap-2026-10-03",
     "monthly": "monthly-2026-11",
