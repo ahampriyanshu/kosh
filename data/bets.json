@@ -997,7 +997,16 @@
     "quantScore": 85,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +3.1%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-13",
+    "closePrice": 233.99000549316406,
+    "returnPct": -4.61,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The high-momentum 52-week breakout thesis failed as the stock immediately faced heavy distribution near the entry price, never breaching a peak above ₹248.88 before breaking the ₹235 invalidation stop. Persistent selling pressure and lack of follow-through volume drove the settlement price down to ₹233.99, invalidating the initial accumulation pattern.",
+      "howToAvoid": "Implement a stricter volume confirmation filter requiring consecutive sessions of above-average accumulation post-breakout, and tighten the invalidation stop to a tighter ATR percentage to cap losses earlier.",
+      "analyzedAt": "2026-12-13T06:59:53.420Z"
+    }
   },
   {
     "id": "st-2026-11-29-srf",
