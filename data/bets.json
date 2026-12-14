@@ -1040,7 +1040,16 @@
     "quantScore": 85,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +3.1%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-14",
+    "closePrice": 233.39999389648438,
+    "returnPct": -4.86,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The high-momentum 52-week breakout thesis failed as VEDL quickly lost buying pressure, peaking merely at ₹248.88 before succumbing to heavy selling. A break below the invalidation stop triggered liquidation at ₹233.40 as broader cyclical sector weakness and diminishing relative volume invalidated the original accumulation pattern.",
+      "howToAvoid": "Implement a stricter volume confirmation filter requiring relative volume to stay above 2.0x for at least three consecutive sessions post-breakout. Additionally, tighten the initial stop-loss to a percentage-based trailing volatility stop (e.g., 1.5x ATR) to exit positions faster before hitting deeper support failures.",
+      "analyzedAt": "2026-12-14T07:07:40.076Z"
+    }
   },
   {
     "id": "st-2026-11-30-srf",
