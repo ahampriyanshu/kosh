@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-15T22:08:54.111Z",
+  "asOf": "2026-12-16T03:00:52.902Z",
   "window": "1d",
   "indianIndices": [
     {
@@ -92,14 +92,14 @@
     {
       "name": "Nikkei 225",
       "symbol": "^N225",
-      "ltp": 58198.21,
-      "changePct": -0.82705903
+      "ltp": 57484.78,
+      "changePct": -1.2258619
     },
     {
       "name": "Hang Seng",
       "symbol": "^HSI",
-      "ltp": 22126.36,
-      "changePct": -0.9224716
+      "ltp": 21860.52,
+      "changePct": -1.2014621
     },
     {
       "name": "FTSE 100",
@@ -111,25 +111,25 @@
   "commodities": [
     {
       "name": "Gold",
-      "value": 3725,
-      "changePct": 0.9594509
+      "value": 3702.9,
+      "changePct": -0.94166005
     },
     {
       "name": "Silver",
-      "value": 42.95,
-      "changePct": 1.9729844
+      "value": 42.48,
+      "changePct": -1.9707391
     },
     {
       "name": "Crude Oil",
-      "value": 76.12,
-      "changePct": -1.8059777
+      "value": 76.62,
+      "changePct": 0.7097804
     }
   ],
   "currencies": [
     {
       "pair": "USD/INR",
       "value": 91.98,
-      "changePct": -0.2061352
+      "changePct": 0
     }
   ],
   "bondYield": null,
@@ -465,7 +465,7 @@
     "composite": 50,
     "regime": "Neutral",
     "session": "morning",
-    "asOf": "2026-12-15T22:08:54.111Z",
+    "asOf": "2026-12-16T03:00:52.902Z",
     "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
     "categories": {
       "breadth": {
@@ -505,8 +505,8 @@
         "metrics": {
           "vix": 14.245,
           "vixChangePct": -4.8271246,
-          "goldChangePct": 0.9594509,
-          "usdinrChangePct": -0.2061352
+          "goldChangePct": -0.94166005,
+          "usdinrChangePct": 0
         }
       },
       "derivatives": {

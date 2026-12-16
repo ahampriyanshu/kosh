@@ -3,15 +3,15 @@
   "id": "daily-2026-12-16",
   "type": "daily",
   "dateKey": "2026-12-16",
-  "generatedAt": "2026-12-15T22:08:54.111Z",
+  "generatedAt": "2026-12-16T03:00:52.902Z",
   "sourceData": {
     "tickers": [],
     "priceSnapshot": {},
-    "searchTimestamp": "2026-12-15T22:08:54.111Z"
+    "searchTimestamp": "2026-12-16T03:00:52.902Z"
   },
   "content": {
     "snapshot": {
-      "asOf": "2026-12-15T22:08:54.111Z",
+      "asOf": "2026-12-16T03:00:52.902Z",
       "window": "1d",
       "indianIndices": [
         {
@@ -104,14 +104,14 @@
         {
           "name": "Nikkei 225",
           "symbol": "^N225",
-          "ltp": 58198.21,
-          "changePct": -0.82705903
+          "ltp": 57484.78,
+          "changePct": -1.2258619
         },
         {
           "name": "Hang Seng",
           "symbol": "^HSI",
-          "ltp": 22126.36,
-          "changePct": -0.9224716
+          "ltp": 21860.52,
+          "changePct": -1.2014621
         },
         {
           "name": "FTSE 100",
@@ -123,25 +123,25 @@
       "commodities": [
         {
           "name": "Gold",
-          "value": 3725,
-          "changePct": 0.9594509
+          "value": 3702.9,
+          "changePct": -0.94166005
         },
         {
           "name": "Silver",
-          "value": 42.95,
-          "changePct": 1.9729844
+          "value": 42.48,
+          "changePct": -1.9707391
         },
         {
           "name": "Crude Oil",
-          "value": 76.12,
-          "changePct": -1.8059777
+          "value": 76.62,
+          "changePct": 0.7097804
         }
       ],
       "currencies": [
         {
           "pair": "USD/INR",
           "value": 91.98,
-          "changePct": -0.2061352
+          "changePct": 0
         }
       ],
       "bondYield": null,
@@ -477,7 +477,7 @@
         "composite": 50,
         "regime": "Neutral",
         "session": "morning",
-        "asOf": "2026-12-15T22:08:54.111Z",
+        "asOf": "2026-12-16T03:00:52.902Z",
         "summary": "Equilibrium regime: balanced cash market participation and calm volatility as participants await fresh directional catalysts.",
         "categories": {
           "breadth": {
@@ -517,8 +517,8 @@
             "metrics": {
               "vix": 14.245,
               "vixChangePct": -4.8271246,
-              "goldChangePct": 0.9594509,
-              "usdinrChangePct": -0.2061352
+              "goldChangePct": -0.94166005,
+              "usdinrChangePct": 0
             }
           },
           "derivatives": {
@@ -536,16 +536,16 @@
         }
       }
     },
-    "outlook": "Indian equity benchmarks are poised for a cautious start following minor losses in the previous session. Broader market breadth remains slightly negative with 26 advances against 31 declines. Sectoral performance is mixed, led by gains in Pharma and Auto, while Energy and Financial Services faced headwinds.",
+    "outlook": "Indian markets are poised for a cautious opening following minor losses in key benchmark indices like Nifty 50 and Sensex. Sectoral performance remains mixed, with defensive sectors like Pharma and Auto showing strength while Energy and Realty face downward pressure. Investors should monitor top movers like GAIL and SUNPHARMA as the market navigates a narrow breadth.",
     "keyTakeaways": [
-      "Nifty 50 closed down 0.12% at 25900.6 and Sensex dipped 0.13% to 84489.31.",
-      "Nifty Pharma (+1.22%) and Nifty Auto (+0.81%) outperformed major sectors.",
-      "Nifty Energy (-0.84%) and Nifty Bank (-0.48%) acted as the primary drags.",
-      "Top market gainers included SUNPHARMA.NS (+2.6%) and SBILIFE.NS (+2.2%).",
-      "GAIL.NS (-7.1%) and INDUSINDBK.NS (-2.3%) led the top losers.",
-      "Market volatility is indicated by VIX at 14.245 with negative breadth of 26 advances to 31 declines."
+      "NIFTY 50 closed down 0.12 percent at 25900.6 and SENSEX slipped 0.13 percent to 84489.31.",
+      "Market breadth is negative with 26 advances and 31 declines.",
+      "NIFTY PHARMA (+1.22 percent) and NIFTY AUTO (+0.81 percent) led the sectoral gains.",
+      "NIFTY ENERGY (-0.84 percent) and NIFTY REALTY (-0.63 percent) were the major sectoral laggards.",
+      "Top gainers included SUNPHARMA.NS (+2.6 percent) and SBILIFE.NS (+2.2 percent), while GAIL.NS (-7.1 percent) and INDUSINDBK.NS (-2.3 percent) saw heavy selling.",
+      "India VIX stands at 14.245, indicating moderate market volatility."
     ]
   },
   "emailSent": true,
-  "checksum": "sha256:0ca8423bfbd52991414781ad6d11d17d2e0c3989687a9d38e9e407c62a55cb69"
+  "checksum": "sha256:74676e27ef4389edb77f39f028be73be64add8d78246a903dbff1a17867830c1"
 }
