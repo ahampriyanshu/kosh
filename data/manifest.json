@@ -1,6 +1,14 @@
 {
   "reports": [
     {
+      "id": "weekly-2026-W52",
+      "type": "weekly",
+      "dateKey": "2026-W52",
+      "date": "2026-12-20",
+      "path": "reports/2026/12/weekly/weekly-2026-W52.json",
+      "checksum": "sha256:5f8fb8c8438caf86fa9d31db1fd9ce3546ac5e7056cd0c810bcc4cc11188e871"
+    },
+    {
       "id": "weekly-2026-W51",
       "type": "weekly",
       "dateKey": "2026-W51",
@@ -1467,7 +1475,7 @@
   ],
   "latest": {
     "daily": "daily-2026-12-18",
-    "weekly": "weekly-2026-W51",
+    "weekly": "weekly-2026-W52",
     "recap": "recap-2026-10-03",
     "monthly": "monthly-2026-11",
     "research": "2"
