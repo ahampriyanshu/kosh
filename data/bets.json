@@ -1129,7 +1129,16 @@
     "quantScore": 82,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +2.6%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-23",
+    "closePrice": 189.60000610351562,
+    "returnPct": -3.01,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The high-momentum breakout failed due to a sudden drying up of institutional accumulation volume below the ₹205 resistance level, leading to an exhaustion of buying pressure. Concurrently, a broader macroeconomic sector rotation away from high-beta IT stocks drove the price down through the invalidation stop to settle at ₹189.6.",
+      "howToAvoid": "Implement a volume-weighted average price (VWAP) trailing stop-loss rule that locks in profits when the price stalls below the resistance level rather than waiting for a rigid absolute stop. Additionally, add a market breadth filter that suspends momentum longs when the underlying sector index loses its 20-day moving average.",
+      "analyzedAt": "2026-12-22T22:16:14.737Z"
+    }
   },
   {
     "id": "st-2026-12-07-hcltech",
