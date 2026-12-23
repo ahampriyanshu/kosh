@@ -1176,7 +1176,16 @@
     "quantScore": 82,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +2.6%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-24",
+    "closePrice": 189.35000610351562,
+    "returnPct": -3.14,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The momentum breakout failed as the stock encountered sharp resistance near the ₹205.17 high, reversing sharply due to broader profit-taking in IT large-caps. Subsequent selling pressure broke the invalidation stop of ₹188, driving the settlement price down to ₹189.35 and rendering the initial accumulation volume insufficient to sustain the upside.",
+      "howToAvoid": "Implement a trailing stop-loss mechanism triggered dynamically once the asset reaches 50% of the distance to the target to lock in partial gains. Additionally, enforce stricter sector breadth filters to filter out high-momentum breakouts occurring when the underlying sector index shows declining relative strength.",
+      "analyzedAt": "2026-12-23T22:01:24.818Z"
+    }
   },
   {
     "id": "st-2026-12-13-jswenergy",
