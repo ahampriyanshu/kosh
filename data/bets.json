@@ -1202,7 +1202,16 @@
     "quantScore": 85,
     "triggers": "Relative Volume Surge > 1.8x; 7-day return +3.2%; RSI > 58",
     "thesis": "Weekly momentum leader with sustained accumulation volume and breakout past resistance.",
-    "status": "active"
+    "status": "closed",
+    "closedOn": "2026-12-27",
+    "closePrice": 475.1000061035156,
+    "returnPct": -3.78,
+    "outcome": "miss",
+    "postMortem": {
+      "whatWentWrong": "The trade failed due to a sudden contraction in momentum following the relative volume surge, causing the price to bleed steadily toward the invalidation stop without sustaining buying pressure. Broader market distribution and failure to hold above immediate support led to a 3.78 percent loss as bids completely dried up near the expiration date.",
+      "howToAvoid": "Implement a strict time-based stop-loss that exits the position if the asset fails to achieve a 50 percent progress toward the target within the first one-third of the holding period. Additionally, require confirmation of volume-weighted average price (VWAP) support retention before maintaining exposure through minor pullbacks.",
+      "analyzedAt": "2026-12-26T21:00:31.704Z"
+    }
   },
   {
     "id": "st-2026-12-13-bpcl",
